@@ -2202,3 +2202,146 @@ main:focus-visible,
   border: none !important;
   box-shadow: none !important;
 }
+
+/* === REDISEÑO HEADER Y MENU MOVIL === */
+@media (max-width: 768px) {
+  .cabecera-wrapper,
+  header.cabecera-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    padding: 8px 12px 10px !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  /* Fila 1: Logo + título a la izquierda y acciones a la derecha */
+  .cabecera-wrapper :has(> nav),
+  .cabecera-wrapper:has(> nav) {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px 6px !important;
+    padding: 0 !important;
+  }
+
+  /* Marca (logo + nombre) compacta */
+  .cabecera-wrapper :has(> nav) > :first-child,
+  .cabecera-wrapper:has(> nav) > :first-child {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+    order: 1 !important;
+  }
+
+  .cabecera-wrapper img {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .cabecera-wrapper h1,
+  .cabecera-wrapper strong,
+  .cabecera-wrapper .marca-titulo,
+  .cabecera-wrapper .titulo-sitio {
+    font-size: 0.96rem !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+  }
+
+  /* Ocultar subtítulo en móvil para ahorrar espacio vertical */
+  .cabecera-wrapper small,
+  .cabecera-wrapper p,
+  .cabecera-wrapper .marca-subtitulo,
+  .cabecera-wrapper .subtitulo-sitio {
+    display: none !important;
+  }
+
+  /* Acciones (brillo + Familias) en la misma fila a la derecha */
+  .cabecera-wrapper :has(> nav) > :last-child:not(nav),
+  .cabecera-wrapper:has(> nav) > :last-child:not(nav) {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    flex-shrink: 0 !important;
+    order: 2 !important;
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  .cabecera-wrapper :has(> nav) > :last-child:not(nav) button,
+  .cabecera-wrapper:has(> nav) > :last-child:not(nav) button {
+    padding: 5px 10px !important;
+    font-size: 0.78rem !important;
+    min-height: 32px !important;
+    min-width: 32px !important;
+  }
+
+  /* Fila 2: Menú principal en 4 columnas iguales sin cortes ni scroll */
+  .cabecera-wrapper nav {
+    order: 3 !important;
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 4px !important;
+    padding: 4px !important;
+    margin: 2px 0 0 !important;
+    overflow: hidden !important;
+    scrollbar-width: none !important;
+    border-radius: 14px !important;
+  }
+
+  .cabecera-wrapper nav::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .cabecera-wrapper nav button,
+  .cabecera-wrapper nav a {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 7px 2px !important;
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+    border-radius: 10px !important;
+  }
+
+  /* Fila 3: Barra de mundos fina, táctil y sin scrollbar visible */
+  .cabecera-wrapper :has(> .btn-mundo) {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 8px !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none !important;
+    padding: 8px 2px 2px !important;
+    margin-top: 6px !important;
+    border-top: 1px solid var(--borde);
+  }
+
+  .cabecera-wrapper :has(> .btn-mundo)::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .cabecera-wrapper .btn-mundo {
+    flex: 0 0 auto !important;
+    padding: 6px 12px !important;
+    font-size: 0.78rem !important;
+    white-space: nowrap !important;
+  }
+
+  /* Aprovechar mejor el espacio superior en móvil */
+  main {
+    padding-top: 14px !important;
+  }
+
+  #vista-inicio .hero-centrado {
+    margin-bottom: 18px !important;
+  }
+}
