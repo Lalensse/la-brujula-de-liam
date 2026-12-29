@@ -1960,3 +1960,152 @@ body.tema-oceano .chincheta-animal .chincheta-fondo {
     margin-right: auto;
   }
 }
+
+/* Hero a pantalla completa (ancho y alto completo) */
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-pantalla-completa {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  margin-top: -28px;
+  height: calc(100vh - 115px);
+  min-height: 460px;
+  max-height: 920px;
+  overflow: hidden;
+  background: #DFEEF5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-fullscreen-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+.placeholder-fullscreen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  text-align: center;
+  color: #334155;
+}
+
+.btn-bajar-hero {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-decoration: none;
+  font-family: var(--fuente-cuerpo);
+  font-size: 1rem;
+  font-weight: 800;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #0C3B2E;
+  border: 2px solid rgba(12, 59, 46, 0.15);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.22);
+  backdrop-filter: blur(6px);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-bajar-hero:hover {
+  transform: translateX(-50%) translateY(-3px);
+  background: #FFFFFF;
+}
+
+/* Bienvenida para pequeños exploradores */
+.bienvenida-exploradores {
+  max-width: 820px;
+  margin: 44px auto 38px;
+  padding: 34px 36px;
+  background: #FFFFFF;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-xl);
+  box-shadow: var(--sombra-sm);
+  text-align: center;
+}
+
+.bienvenida-exploradores h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+  color: #0F172A;
+}
+
+.bienvenida-lead {
+  margin: 0 auto 14px;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #0F766E;
+  max-width: 52ch;
+}
+
+.bienvenida-cuerpo {
+  margin: 0 auto;
+  font-size: 1.04rem;
+  line-height: 1.7;
+  color: #334155;
+  max-width: 64ch;
+}
+
+/* Selector visual de mundos debajo de la pregunta */
+.seccion-mundos-inicio {
+  margin-bottom: 48px;
+}
+
+.subtitulo-eligemundo {
+  text-align: center;
+  margin: -10px 0 24px;
+  color: #475569;
+  font-size: 1rem;
+}
+
+.tarjeta-mundo-inicio {
+  justify-content: space-between;
+}
+
+.tarjeta-mundo-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #0F766E;
+}
+
+.tarjeta-mundo-inicio:hover .tarjeta-mundo-cta {
+  color: #EA6A2C;
+}
+
+@media (max-width: 768px) {
+  .hero-pantalla-completa {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    margin-top: -16px;
+  }
+  .btn-bajar-hero {
+    bottom: 12px;
+    padding: 8px 18px;
+    font-size: 0.88rem;
+  }
+  .bienvenida-exploradores {
+    margin: 26px auto 28px;
+    padding: 24px 20px;
+  }
+}

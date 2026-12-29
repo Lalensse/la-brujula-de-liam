@@ -62,33 +62,41 @@
     <!-- VISTA 1: EXPLORAR (MAPA) -->
     
     <section id="vista-inicio" class="vista vista-activa" aria-labelledby="titulo-bienvenida">
-      <div class="hero-bienvenida">
-        <div class="bienvenida-texto">
-          <div class="bienvenida-marca">
-            <span class="bienvenida-badge">🧭 Atlas interactivo</span>
-          </div>
-          <h1 id="titulo-bienvenida">¡Hola! Bienvenido a La brújula de Liam</h1>
-          <p class="bienvenida-desc">
-            Un lugar para explorar mundos increíbles, descubrir animales reales y prehistóricos, jugar con pistas y aprender a cuidar nuestro planeta.
-          </p>
-          <p class="bienvenida-llamada">Elige un mundo abajo o en la barra superior para empezar la aventura.</p>
+      <!-- 1. Hero a pantalla completa -->
+      <div class="hero-pantalla-completa">
+        <img
+          src="img/hero-liam.gif"
+          alt="La brújula de Liam: mapa del mundo y Liam explorador dando la bienvenida"
+          class="hero-fullscreen-img"
+          onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='img/hero-liam.jpg';}else{this.style.display='none';this.nextElementSibling.hidden=false;}"
+        >
+        <div class="placeholder-fullscreen" hidden>
+          <span style="font-size:3.5rem" aria-hidden="true">🧭🧒</span>
+          <p>Guarda tu imagen hero en <code>img/hero-liam.gif</code> o <code>img/hero-liam.jpg</code></p>
         </div>
-        <div class="bienvenida-ilustracion">
-          <img
-            src="img/liam-bienvenida.png"
-            alt="Caricatura de Liam explorador dando la bienvenida"
-            class="img-liam-hero"
-            onerror="this.style.display='none'; this.nextElementSibling.hidden=false;"
-          >
-          <div class="placeholder-liam" hidden>
-            <span class="placeholder-emoji" aria-hidden="true">🧒🧭</span>
-            <span class="placeholder-texto">Guarda la caricatura en<br><code>img/liam-bienvenida.png</code></span>
-          </div>
-        </div>
+        <a href="#bienvenida-exploradores" class="btn-bajar-hero" aria-label="Bajar a la bienvenida y elegir mundo">
+          ¡Empezar la aventura! ↓
+        </a>
       </div>
 
-      <h2 class="titulo-eligemundo">¿Qué mundo quieres explorar hoy?</h2>
-      <div id="grid-mundos-inicio" class="grid-mundos-inicio"></div>
+      <!-- 2. Texto introductorio para pequeños exploradores -->
+      <div id="bienvenida-exploradores" class="bienvenida-exploradores">
+        <span class="bienvenida-badge">🧭 Cuaderno de aventuras</span>
+        <h1 id="titulo-bienvenida">¡Hola, pequeño explorador!</h1>
+        <p class="bienvenida-lead">
+          Soy Liam y esta es mi brújula mágica. ¿Te vienes de viaje conmigo por todo el planeta?
+        </p>
+        <p class="bienvenida-cuerpo">
+          Aquí vamos a recorrer selvas misteriosas, bucear hasta el fondo del océano, buscar bichos asombrosos y viajar en el tiempo para conocer dinosaurios gigantes. En cada mundo podrás acercar el mapa, descubrir secretos de cada animal, jugar para ganar estrellas en tu pasaporte y cumplir misiones de Guardián para cuidar la Tierra.
+        </p>
+      </div>
+
+      <!-- 3. Selector de mundos debajo de la pregunta -->
+      <div id="selector-mundos-home" class="seccion-mundos-inicio">
+        <h2 class="titulo-eligemundo">¿Qué mundo te gustaría explorar hoy?</h2>
+        <p class="subtitulo-eligemundo">Toca una tarjeta para abrir su mapa y comenzar el viaje:</p>
+        <div id="grid-mundos-inicio" class="grid-mundos-inicio" role="list"></div>
+      </div>
     </section>
 
     <section id="vista-explorar" class="vista" aria-labelledby="titulo-explorar">

@@ -275,33 +275,45 @@
     });
 
     const grid = document.getElementById("grid-mundos-inicio");
-    if (!grid) return;
+    if (!grid || !datos || !Array.isArray(datos.mundos)) return;
     grid.innerHTML = "";
 
-    const iconosMundo = { "insectos-y-aracnidos": "🕷️", "dinosaurios": "🦕", "oceanos": "🌊" };
+    const iconosMundo = {
+      "selvas-america": "🌴",
+      "insectos-y-aracnidos": "🕷️",
+      "dinosaurios": "🦕",
+      "oceanos": "🌊"
+    };
 
     datos.mundos.forEach(function (m) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "tarjeta-mundo-inicio";
-      const icono = iconosMundo[m.id] || "🌴";
+      btn.setAttribute("role", "listitem");
+
+      const icono = iconosMundo[m.id] || "🌍";
       const intro = typeof m.introExplorar === "string"
         ? m.introExplorar
-        : (m.introExplorar["8-10"] || m.introExplorar["6-7"] || "");
+        : (m.introExplorar["6-7"] || m.introExplorar["8-10"] || "");
+      const numAnimales = Array.isArray(m.animales) ? m.animales.length : 0;
 
       btn.innerHTML =
-        '<span class="tarjeta-mundo-icono" aria-hidden="true">' + icono + "</span>" +
-        "<h3>" + m.nombre + "</h3>" +
-        "<p>" + intro + "</p>";
+        "<div>" +
+          '<span class="tarjeta-mundo-icono" aria-hidden="true">' + icono + "</span>" +
+          "<h3>" + m.nombre + "</h3>" +
+          "<p>" + intro + "</p>" +
+        "</div>" +
+        '<span class="tarjeta-mundo-cta">Explorar (' + numAnimales + ' animales) →</span>';
 
       btn.addEventListener("click", function () {
         estado.mundoId = m.id;
-        estado.regionActivaMapa = m.regiones[0] ? m.regiones[0].id : "";
+        estado.regionActivaMapa = m.regiones && m.regiones[0] ? m.regiones[0].id : "";
         estado.filtroGrupo = "todos";
         estado.filtroRegion = "todas";
         if (typeof aplicarZoomMapa === "function") aplicarZoomMapa(null);
         renderizarSelectorMundos();
         cambiarVista("explorar");
+        window.scrollTo({ top: 0, behavior: "smooth" });
       });
 
       grid.appendChild(btn);
