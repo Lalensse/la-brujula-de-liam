@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>La brújula de Liam</title>
+  <link rel="icon" type="image/png" href="img/logo-liam.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="salto-contenido" href="#contenido-principal">Saltar al contenido principal</a>
+
+<header class="cabecera-wrapper">
+    <div class="cabecera-moderna">
+      <a href="#explorar" class="marca-bloque" id="enlace-home" aria-label="Volver al inicio de La brújula de Liam">
+        <img src="img/logo-liam.png" alt="Logo de La brújula de Liam" class="logo-imagen" width="58" height="58">
+        <div class="marca-textos">
+          <span class="nombre-marca">La brújula de Liam</span>
+          <span class="lema-marca">Atlas interactivo de naturaleza</span>
+        </div>
+      </a>
+
+      <nav class="nav-pildora" aria-label="Menú principal">
+        <button type="button" class="btn-nav activo" data-vista="explorar" aria-current="page">
+          <span>Explorar</span>
+        </button>
+        <button type="button" class="btn-nav" data-vista="animales">
+          <span>Animales</span>
+        </button>
+        <button type="button" class="btn-nav" data-vista="jugar">
+          <span>Jugar</span>
+        </button>
+        <button type="button" class="btn-nav" data-vista="cuidar">
+          <span>Cuidar</span>
+        </button>
+      </nav>
+
+      <div class="acciones-derecha">
+        <button type="button" class="btn-icono-suave" id="btn-movimiento" aria-pressed="false" title="Reducir animaciones">
+          <span aria-hidden="true">✨</span>
+          <span class="sr-only">Reducir animaciones</span>
+        </button>
+        <button type="button" class="btn-adultos" id="btn-familias" data-vista="familias">
+          Familias
+        </button>
+      </div>
+    </div>
+    <section class="barra-mundos-wrapper" aria-label="Elegir mundo">
+    <div id="selector-mundos-botones" class="mundos-botones" role="group" aria-label="Mundos disponibles"></div>
+  </section>
+  </header>
+
+<!-- Barra independiente de mundos con botones táctiles -->
+    
+
+  <main id="contenido-principal" class="contenedor-principal" tabindex="-1">
+    <div id="anuncios-accesibles" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- VISTA 1: EXPLORAR (MAPA) -->
+    <section id="vista-explorar" class="vista" aria-labelledby="titulo-explorar">
+      <div class="hero-selva">
+        <div class="hero-texto">
+          <span class="etiqueta-hero">Expedición interactiva</span>
+          <h1 id="titulo-explorar">Explora las selvas de América</h1>
+          <p id="intro-explorar"></p>
+        </div>
+      </div>
+
+      <div class="layout-mapa">
+        <div class="tarjeta-superficie caja-mapa">
+          <div class="cabecera-caja">
+            <h2>Elige una región en el mapa</h2>
+            <div class="botones-regiones" role="group" aria-label="Elegir región de la selva">
+              <button type="button" class="btn-chip" data-region-btn="mexico">México</button>
+              <button type="button" class="btn-chip" data-region-btn="centroamerica">Centroamérica</button>
+              <button type="button" class="btn-chip" data-region-btn="caribe">Caribe</button>
+              <button type="button" class="btn-chip" data-region-btn="sudamerica">Sudamérica</button>
+            </div>
+          </div>
+
+          <div class="mapa-contenedor">
+        <svg class="mapa-svg" viewBox="0 0 1000 500" role="img" aria-label="Mapamundi interactivo de La brújula de Liam">
+          <defs>
+            <linearGradient id="oceanoAtlas" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#CBEBFA"/>
+              <stop offset="50%" stop-color="#E3F4FD"/>
+              <stop offset="100%" stop-color="#C5E6F7"/>
+            </linearGradient>
+          </defs>
+          <g id="mapa-camara">
+          <!-- Océano y cuadrícula de atlas -->
+          <rect width="1000" height="500" rx="18" fill="url(#oceanoAtlas)"/>
+          <g class="cuadricula-mapa" stroke="rgba(12,59,46,0.08)" stroke-width="1" stroke-dasharray="4 4">
+            <line x1="0" y1="125" x2="1000" y2="125"/>
+            <line x1="0" y1="250" x2="1000" y2="250" stroke-dasharray="none" stroke="rgba(12,59,46,0.14)"/>
+            <line x1="0" y1="375" x2="1000" y2="375"/>
+            <line x1="250" y1="0" x2="250" y2="500"/>
+            <line x1="500" y1="0" x2="500" y2="500"/>
+            <line x1="750" y1="0" x2="750" y2="500"/>
+          </g>
+
+          <!-- Norteamérica -->
+          <g class="region-mapa" data-region="norteamerica" tabindex="0" role="button" aria-label="Norteamérica">
+            <path d="M55,95 L95,62 L165,48 L245,55 L305,40 L335,68 L285,102 L270,138 L248,162 L222,175 L205,205 L182,212 L162,190 L132,165 L110,128 L72,118 Z"/>
+            <text x="188" y="132" class="etiqueta-mapa">Norteamérica</text>
+          </g>
+
+          <!-- Centroamérica y Caribe -->
+          <g class="region-mapa" data-region="centroamerica" tabindex="0" role="button" aria-label="Centroamérica">
+            <path d="M182,212 L205,205 L228,225 L252,248 L242,262 L214,248 L192,232 Z"/>
+            <circle cx="268" cy="222" r="7"/>
+            <circle cx="288" cy="230" r="5"/>
+            <text x="200" y="254" class="etiqueta-mapa">Centroamérica</text>
+          </g>
+
+          <!-- Sudamérica -->
+          <g class="region-mapa" data-region="sudamerica" tabindex="0" role="button" aria-label="Sudamérica">
+            <path d="M252,248 L302,250 L345,275 L376,315 L358,365 L322,415 L292,462 L274,458 L266,408 L254,352 L238,305 Z"/>
+            <text x="304" y="348" class="etiqueta-mapa">Sudamérica</text>
+          </g>
+
+          <!-- Europa -->
+          <g class="region-mapa" data-region="europa" tabindex="0" role="button" aria-label="Europa">
+            <path d="M448,132 L468,95 L510,72 L565,70 L592,98 L585,136 L552,158 L518,164 L485,168 L454,158 Z"/>
+            <text x="522" y="126" class="etiqueta-mapa">Europa</text>
+          </g>
+
+          <!-- África -->
+          <g class="region-mapa" data-region="africa" tabindex="0" role="button" aria-label="África">
+            <path d="M445,186 L498,175 L558,184 L594,218 L616,265 L598,325 L566,385 L532,412 L506,382 L496,315 L455,278 L434,232 Z"/>
+            <path d="M618,342 L630,336 L632,368 L616,372 Z"/>
+            <text x="526" y="286" class="etiqueta-mapa">África</text>
+          </g>
+
+          <!-- Asia -->
+          <g class="region-mapa" data-region="asia" tabindex="0" role="button" aria-label="Asia">
+            <path d="M592,72 L685,58 L795,68 L885,95 L915,138 L875,188 L835,235 L782,258 L738,242 L702,272 L668,248 L628,225 L595,184 L585,136 Z"/>
+            <circle cx="888" cy="196" r="8"/>
+            <circle cx="842" cy="274" r="9"/>
+            <text x="738" y="164" class="etiqueta-mapa">Asia</text>
+          </g>
+
+          <!-- Oceanía -->
+          <g class="region-mapa" data-region="oceania" tabindex="0" role="button" aria-label="Oceanía">
+            <path d="M775,322 L832,308 L884,328 L898,376 L868,412 L812,406 L772,374 Z"/>
+            <path d="M922,405 L938,395 L945,425 L924,432 Z"/>
+            <text x="836" y="366" class="etiqueta-mapa">Oceanía</text>
+          </g>
+
+          <!-- Antártida -->
+          <g class="region-mapa" data-region="antartida" tabindex="0" role="button" aria-label="Antártida">
+            <path d="M210,486 L340,472 L500,468 L670,472 L810,486 L830,500 L190,500 Z"/>
+            <text x="500" y="492" class="etiqueta-mapa" style="font-size:12px">Antártida</text>
+          </g>
+
+            <g id="capa-chinchetas"></g>
+        </g>
+
+          <!-- Rosa de los vientos decorativa -->
+          <g transform="translate(88, 412)" opacity="0.72">
+            <circle cx="0" cy="0" r="28" fill="rgba(255,255,255,0.55)" stroke="#0C3B2E" stroke-width="1.5"/>
+            <polygon points="0,-22 6,0 0,-4 -6,0" fill="#EA6A2C"/>
+            <polygon points="0,22 6,0 0,4 -6,0" fill="#0C3B2E"/>
+            <polygon points="-22,0 0,-6 -4,0 0,6" fill="#0C3B2E"/>
+            <polygon points="22,0 0,-6 4,0 0,6" fill="#0C3B2E"/>
+            <text x="0" y="-32" text-anchor="middle" font-size="11" font-weight="800" fill="#0C3B2E">N</text>
+          </g>
+        </svg>
+        <button type="button" id="btn-reset-zoom" class="btn-reset-zoom" hidden>🌍 Ver mapa completo</button>
+      </div>
+        </div>
+
+        <aside class="tarjeta-superficie panel-region" id="panel-region" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- VISTA 2: CATÁLOGO DE ANIMALES -->
+    <section id="vista-animales" class="vista" hidden aria-labelledby="titulo-animales">
+      <div class="cabecera-seccion">
+        <div>
+          <h1 id="titulo-animales">Animales de la selva</h1>
+          <p class="subtitulo-seccion">Filtra por grupo o región y descubre quién vive entre los árboles y ríos.</p>
+        </div>
+        <span id="contador-animales" class="pildora-contador" aria-live="polite"></span>
+      </div>
+
+      <div class="barra-filtros">
+        <div id="filtros-grupo" class="grupo-filtros" role="group" aria-label="Filtrar por tipo de animal"></div>
+        <div id="filtros-region" class="grupo-filtros" role="group" aria-label="Filtrar por región"></div>
+      </div>
+
+      <div id="grid-animales" class="grid-animales"></div>
+    </section>
+
+    <!-- VISTA 3: FICHA DEL ANIMAL -->
+    <section id="vista-ficha" class="vista" hidden aria-labelledby="titulo-ficha">
+      <div class="barra-volver">
+        <button type="button" class="btn-secundario" id="btn-volver-catalogo">← Volver a animales</button>
+        </div>
+      <article id="contenido-ficha" class="tarjeta-superficie tarjeta-ficha"></article>
+    </section>
+
+    <!-- VISTA 4: COMPARADOR DE TAMAÑO -->
+    <!-- VISTA 5: JUEGOS -->
+    <section id="vista-jugar" class="vista" hidden aria-labelledby="titulo-jugar">
+      <div class="cabecera-seccion">
+        <div>
+          <h1 id="titulo-jugar">Juegos de la selva</h1>
+          <p class="subtitulo-seccion">Prueba todas las veces que quieras: equivocarse también enseña.</p>
+        </div>
+      </div>
+
+      <div class="selector-juegos" role="group" aria-label="Elegir juego">
+        <button type="button" class="btn-juego activo" id="btn-tab-adivina" data-juego="adivina" aria-pressed="true">
+          <span aria-hidden="true">🔍</span> Adivina el animal
+        </button>
+        <button type="button" class="btn-juego" id="btn-tab-alimento" data-juego="alimento" aria-pressed="false">
+          <span aria-hidden="true">🥭</span> ¿Qué come cada uno?
+        </button>
+        <button type="button" class="btn-juego" id="btn-tab-hogar" data-juego="hogar" aria-pressed="false">🏡 Prepara su hogar</button>
+        <button type="button" class="btn-juego" id="btn-tab-memoria" data-juego="memoria" aria-pressed="false">🃏 Memoria del Atlas</button>
+      </div>
+
+      <div id="area-juego" class="tarjeta-superficie area-juego" aria-live="polite"></div>
+    </section>
+
+    <!-- VISTA 6: CÓMO CUIDAR LA SELVA -->
+    <section id="vista-cuidar" class="vista" hidden aria-labelledby="titulo-cuidar">
+      <div class="cabecera-seccion">
+        <div>
+          <h1 id="titulo-cuidar">Cómo podemos cuidar la selva</h1>
+          <p id="intro-cuidar" class="subtitulo-seccion"></p>
+        </div>
+      </div>
+      <div id="grid-cuidar" class="grid-cuidar"></div>
+    </section>
+
+    <!-- VISTA 7: FAMILIAS Y PROFESORADO -->
+    <section id="vista-familias" class="vista" hidden aria-labelledby="titulo-familias">
+      <div class="cabecera-seccion">
+        <div>
+          <h1 id="titulo-familias">Familias y profesorado</h1>
+          <p class="subtitulo-seccion">Fuentes científicas, estado de verificación y política de privacidad.</p>
+        </div>
+      </div>
+
+      <div class="grid-info-adultos">
+        <article class="tarjeta-superficie tarjeta-info">
+          <h2>Enfoque educativo</h2>
+          <ul>
+            <li><strong>Lectura clara y directa:</strong> textos pensados para niños de 6 a 10 años, con audio opcional dentro de la ficha de cada animal.</li>
+            <li><strong>Juegos sin penalización:</strong> sin temporizadores ni vidas; cada intento ofrece una pista amable.</li>
+            <li><strong>Sin distracciones:</strong> interfaz limpia, botones amplios y opción de reducir animaciones.</li>
+          </ul>
+        </article>
+
+        <article class="tarjeta-superficie tarjeta-info">
+          <h2>Privacidad y rigor</h2>
+          <ul>
+            <li><strong>Cero rastreo:</strong> sin cookies, registro, publicidad ni analítica.</li>
+            <li><strong>Zona infantil cerrada:</strong> no hay enlaces externos fuera de esta sección.</li>
+            <li><strong>Transparencia:</strong> los datos cuantitativos, estados UICN con año y fotos pendientes figuran como <em>Dato no disponible</em> hasta su verificación directa.</li>
+          </ul>
+        </article>
+      </div>
+
+      <section class="bloque-tabla" aria-labelledby="titulo-tabla-fuentes">
+        <h2 id="titulo-tabla-fuentes">Tabla de especies, fuentes y verificaciones pendientes</h2>
+        <div class="tabla-responsiva">
+          <table class="tabla-fuentes">
+            <thead>
+              <tr>
+                <th>Especie</th>
+                <th>Estado UICN y año</th>
+                <th>Tamaño / Peso</th>
+                <th>Fuentes objetivo y enlace</th>
+                <th>Crédito fotográfico</th>
+                <th>Dudas pendientes</th>
+              </tr>
+            </thead>
+            <tbody id="cuerpo-tabla-fuentes"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Proyecto educativo sobre biodiversidad · Sin cookies, sin registro y sin publicidad.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

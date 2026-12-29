@@ -1,0 +1,2856 @@
+{
+  "mundos": [
+    {
+      "id": "selvas-america",
+      "nombre": "Selvas de América",
+      "introExplorar": {
+        "6-7": "Las selvas de América son bosques llenos de árboles, lluvia y animales increíbles. Toca una región del mapa para empezar.",
+        "8-10": "En América existen selvas lluviosas de tierras bajas, bosques nubosos de montaña y selvas insulares en el Caribe. Elige una región en el mapa para descubrir qué animales viven allí."
+      },
+      "introCuidar": {
+        "6-7": "Aunque vivamos lejos de la selva, nuestras acciones de cada día ayudan a cuidar los bosques y a sus animales.",
+        "8-10": "Las selvas y los bosques de todo el planeta están conectados con nuestra vida diaria. Con pequeños gestos cotidianos y aprendiendo sobre la naturaleza, podemos ayudar a protegerlos."
+      },
+      "regiones": [
+        {
+          "id": "mexico",
+          "nombre": "México",
+          "descripcion_6_7": "En el sureste de México hay selvas muy verdes y bosques con nubes donde viven jaguares, tapires y quetzales.",
+          "descripcion_8_10": "Incluye selvas húmedas como la Selva Lacandona y Los Tuxtlas, además de bosques nubosos de montaña con una enorme variedad de plantas y animales."
+        },
+        {
+          "id": "centroamerica",
+          "nombre": "Centroamérica",
+          "descripcion_6_7": "Es un puente de selvas entre el norte y el sur de América lleno de ríos, montañas con niebla y aves de colores.",
+          "descripcion_8_10": "Abarca selvas lluviosas y bosques nubosos desde Guatemala y Belice hasta Panamá. Funciona como un corredor natural fundamental para muchas especies."
+        },
+        {
+          "id": "caribe",
+          "nombre": "Caribe",
+          "descripcion_6_7": "En varias islas del Caribe hay selvas tropicales muy húmedas donde cantan ranitas diminutas por la noche.",
+          "descripcion_8_10": "Son selvas insulares húmedas, como el bosque tropical de El Yunque en Puerto Rico, con especies únicas adaptadas a vivir en islas."
+        },
+        {
+          "id": "sudamerica",
+          "nombre": "Sudamérica",
+          "descripcion_6_7": "Aquí está la Amazonia, la selva más grande del mundo, con ríos enormes y miles de animales diferentes.",
+          "descripcion_8_10": "Reúne la gran cuenca del Amazonas, la selva lluviosa del Chocó, la Mata Atlántica y selvas de montaña como las Yungas andinas."
+        }
+      ],
+      "grupos": [
+        {
+          "id": "todos",
+          "nombre": "Todos",
+          "icono": "🌍"
+        },
+        {
+          "id": "mamifero",
+          "nombre": "Mamíferos",
+          "icono": "🐾"
+        },
+        {
+          "id": "ave",
+          "nombre": "Aves",
+          "icono": "🦜"
+        },
+        {
+          "id": "reptil",
+          "nombre": "Reptiles",
+          "icono": "🦎"
+        },
+        {
+          "id": "anfibio",
+          "nombre": "Anfibios",
+          "icono": "🐸"
+        },
+        {
+          "id": "insecto",
+          "nombre": "Insectos",
+          "icono": "🦋"
+        }
+      ],
+      "alimentosOpciones": [
+        {
+          "id": "frutas",
+          "etiqueta": "Frutas",
+          "icono": "🥭"
+        },
+        {
+          "id": "hojas",
+          "etiqueta": "Hojas y plantas",
+          "icono": "🍃"
+        },
+        {
+          "id": "insectos",
+          "etiqueta": "Insectos",
+          "icono": "🐜"
+        },
+        {
+          "id": "peces",
+          "etiqueta": "Peces de río",
+          "icono": "🐟"
+        },
+        {
+          "id": "otros-animales",
+          "etiqueta": "Otros animales",
+          "icono": "🦌"
+        }
+      ],
+      "accionesCuidar": [
+        {
+          "icono": "📄",
+          "titulo": "Aprovecha bien el papel",
+          "texto_6_7": "Dibuja y escribe por los dos lados de cada hoja antes de reciclarla.",
+          "texto_8_10": "El papel viene de los árboles. Usar las hojas por ambas caras y reciclarlas reduce la necesidad de talar bosques."
+        },
+        {
+          "icono": "💧",
+          "titulo": "Cuida el agua cada día",
+          "texto_6_7": "Cierra el grifo mientras te lavas los dientes para no desperdiciar agua.",
+          "texto_8_10": "Los ríos y las selvas forman parte del mismo ciclo del agua. Ahorrar agua en casa ayuda a mantener sanos los ecosistemas."
+        },
+        {
+          "icono": "📚",
+          "titulo": "Aprende y comparte",
+          "texto_6_7": "Cuéntale a tu familia qué animal de la selva te ha gustado más hoy.",
+          "texto_8_10": "Conocer cómo viven los animales y por qué son importantes para la selva despierta el interés por protegerlos."
+        },
+        {
+          "icono": "🛒",
+          "titulo": "Elige con cuidado en familia",
+          "texto_6_7": "Con ayuda de los adultos, busca cuadernos y madera hechos con papel reciclado.",
+          "texto_8_10": "Los productos con sellos de gestión forestal responsable o materiales reciclados ayudan a cuidar los bosques del planeta."
+        },
+        {
+          "icono": "♻️",
+          "titulo": "Repara, reutiliza y recicla",
+          "texto_6_7": "Antes de tirar un juguete o un envase, piensa si se puede volver a usar.",
+          "texto_8_10": "Producir menos residuos reduce la contaminación del aire, el suelo y los ríos que conectan todo el planeta."
+        }
+      ],
+      "animales": [
+        {
+          "id": "jaguar",
+          "nombre": "Jaguar",
+          "cientifico": "Panthera onca",
+          "grupo": "mamifero",
+          "grupoNombre": "Mamífero",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Selvas húmedas de México, Centroamérica y Sudamérica",
+          "dietaCategoria": "otros-animales",
+          "dietaTexto": "Otros animales de la selva y de los ríos",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "nino",
+          "colorFondo": "#FDEBD0",
+          "icono": "🐆",
+          "texto_6_7": "El jaguar es el felino más grande de América. Tiene el pelo amarillo con manchas negras que le ayudan a esconderse entre las hojas. A diferencia de otros gatos, le encanta nadar en los ríos.",
+          "texto_8_10": "El jaguar vive en las selvas húmedas desde México hasta Sudamérica y es el felino de mayor tamaño del continente. Es un animal solitario, muy ágil y excelente nadador que suele desplazarse cerca de ríos y lagunas. Se alimenta de otros animales de la selva y sus manchas en forma de roseta le sirven para camuflarse entre las luces y sombras del bosque.",
+          "curiosidad_6_7": "Le gusta mucho el agua y puede nadar cruzando ríos anchos.",
+          "curiosidad_8_10": "Al contrario que la mayoría de los felinos domésticos, el jaguar busca zonas con agua y nada con facilidad para desplazarse o refrescarse.",
+          "pistas_6_7": [
+            "Soy el felino más grande de América.",
+            "Tengo manchas negras en el pelo.",
+            "Me encanta nadar en los ríos."
+          ],
+          "pistas_8_10": [
+            "Soy un felino solitario que vive desde México hasta Sudamérica.",
+            "Mis manchas en forma de roseta me camuflan entre la vegetación.",
+            "Soy un nadador excelente."
+          ],
+          "refuerzoAlimento": "¡Exacto! El jaguar es carnívoro y caza otros animales de la selva.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del jaguar (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; CONABIO; Animal Diversity Web",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar longitud cabeza-cuerpo frente a longitud con cola y año UICN."
+          }
+        },
+        {
+          "id": "perezoso",
+          "nombre": "Perezoso de garganta marrón",
+          "cientifico": "Bradypus variegatus",
+          "grupo": "mamifero",
+          "grupoNombre": "Mamífero",
+          "regiones": [
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Copas de los árboles en Centroamérica y Sudamérica",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Hojas tiernas y brotes",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "nino",
+          "colorFondo": "#E8F5E9",
+          "icono": "🦥",
+          "texto_6_7": "Este perezoso pasa casi toda su vida colgado de las ramas de los árboles. Se mueve muy despacio para ahorrar energía y pasar desapercibido. Come sobre todo hojas tiernas.",
+          "texto_8_10": "El perezoso de garganta marrón habita en las copas de las selvas de Centroamérica y Sudamérica. Sus largas uñas curvadas le permiten sujetarse a las ramas sin esfuerzo, incluso mientras duerme. Como su dieta de hojas aporta poca energía, se desplaza con mucha calma y solo baja al suelo de vez en cuando.",
+          "curiosidad_6_7": "Puede dormir colgado de una rama sin caerse gracias a sus uñas largas.",
+          "curiosidad_8_10": "Sus uñas curvadas actúan como ganchos naturales que le permiten mantenerse colgado de las ramas sin gastar casi energía.",
+          "pistas_6_7": [
+            "Vivo colgado de las ramas de los árboles.",
+            "Me muevo muy despacito.",
+            "Mi comida favorita son las hojas."
+          ],
+          "pistas_8_10": [
+            "Habito en las copas de los árboles en Centroamérica y Sudamérica.",
+            "Ahorro energía moviéndome muy despacio.",
+            "Me alimento casi exclusivamente de hojas."
+          ],
+          "refuerzoAlimento": "¡Muy bien! El perezoso come hojas tiernas en lo alto de los árboles.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del perezoso de garganta marrón (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; Smithsonian Tropical Research Institute (STRI)",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar peso medio adulto y relación con algas del pelaje."
+          }
+        },
+        {
+          "id": "tapir",
+          "nombre": "Tapir centroamericano",
+          "cientifico": "Tapirus bairdii",
+          "grupo": "mamifero",
+          "grupoNombre": "Mamífero",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Selvas y orillas de ríos en México, Centroamérica y noroeste de Sudamérica",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Hojas, brotes y frutos caídos",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "nino",
+          "colorFondo": "#EFEBE9",
+          "icono": "🦏",
+          "texto_6_7": "El tapir es un animal grande que vive en las selvas de México y Centroamérica. Tiene un hocico largo y flexible que parece una pequeña trompa. Le gusta mucho bañarse y comer plantas y frutas.",
+          "texto_8_10": "El tapir centroamericano es un mamífero herbívoro que recorre el suelo de la selva y las orillas de los ríos. Usa su nariz alargada y móvil para agarrar hojas, brotes y frutos caídos. Al comer frutas y desplazarse grandes distancias, ayuda a repartir semillas y a que crezcan nuevos árboles en la selva.",
+          "curiosidad_6_7": "Ayuda a que crezcan nuevos árboles repartiendo semillas por la selva.",
+          "curiosidad_8_10": "Se le considera un gran jardinero de la selva porque dispersa semillas a largas distancias al desplazarse por el bosque.",
+          "pistas_6_7": [
+            "Tengo un hocico que parece una pequeña trompa.",
+            "Me encanta bañarme en los ríos.",
+            "Como plantas y frutas del suelo."
+          ],
+          "pistas_8_10": [
+            "Soy un gran mamífero herbívoro de México y Centroamérica.",
+            "Uso mi nariz flexible para agarrar hojas y frutos.",
+            "Ayudo a dispersar semillas por la selva."
+          ],
+          "refuerzoAlimento": "¡Correcto! El tapir usa su hocico flexible para agarrar hojas y plantas.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del tapir centroamericano (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; CONABIO; IUCN Tapir Specialist Group",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar altura a la cruz para el comparador y estado UICN vigente."
+          }
+        },
+        {
+          "id": "delfin-rosado",
+          "nombre": "Delfín rosado del Amazonas",
+          "cientifico": "Inia geoffrensis",
+          "grupo": "mamifero",
+          "grupoNombre": "Mamífero",
+          "regiones": [
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Ríos de la selva amazónica y del Orinoco en Sudamérica",
+          "dietaCategoria": "peces",
+          "dietaTexto": "Peces de río y pequeños crustáceos",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "nino",
+          "colorFondo": "#FCE4EC",
+          "icono": "🐬",
+          "texto_6_7": "Este delfín no vive en el mar, sino en los ríos de la selva amazónica. Muchos adultos tienen la piel de color rosado. Nada entre las raíces y busca peces en el agua.",
+          "texto_8_10": "El delfín rosado, también llamado boto, habita en los ríos de agua dulce de las cuencas del Amazonas y el Orinoco. Su cuello es más flexible que el de los delfines marinos, lo que le permite girar la cabeza para moverse entre troncos y árboles inundados mientras busca peces y crustáceos.",
+          "curiosidad_6_7": "Puede girar el cuello mucho mejor que los delfines del mar.",
+          "curiosidad_8_10": "Al no tener fusionadas las vértebras del cuello como otros delfines, puede girar la cabeza con facilidad para nadar en bosques inundados.",
+          "pistas_6_7": [
+            "Vivo en ríos de agua dulce, no en el mar.",
+            "Muchos adultos de mi especie somos rosados.",
+            "Busco peces entre las raíces bajo el agua."
+          ],
+          "pistas_8_10": [
+            "Soy un mamífero acuático de las cuencas del Amazonas y el Orinoco.",
+            "También me llaman boto.",
+            "Tengo un cuello muy flexible para nadar entre troncos inundados."
+          ],
+          "refuerzoAlimento": "¡Genial! El delfín rosado busca peces en los ríos de la selva.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del delfín rosado del Amazonas (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; Society for Marine Mammalogy",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar clasificación taxonómica vigente en UICN y rango de longitud."
+          }
+        },
+        {
+          "id": "quetzal",
+          "nombre": "Quetzal resplandeciente",
+          "cientifico": "Pharomachrus mocinno",
+          "grupo": "ave",
+          "grupoNombre": "Ave",
+          "regiones": [
+            "mexico",
+            "centroamerica"
+          ],
+          "dondeViveTexto": "Bosques nubosos de montaña en México y Centroamérica",
+          "dietaCategoria": "frutas",
+          "dietaTexto": "Frutos del bosque, sobre todo de árboles de la familia del aguacate",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "nino",
+          "colorFondo": "#E0F2F1",
+          "icono": "🦜",
+          "texto_6_7": "El quetzal es un ave de colores verdes y rojos muy brillantes. Vive en las selvas altas donde siempre hay niebla y nubes. Come sobre todo frutos del bosque.",
+          "texto_8_10": "El quetzal resplandeciente vive en los bosques nubosos de México y Centroamérica. Los machos son famosos por las plumas larguísimas y de color verde esmeralda que les cuelgan de la cola. Se alimenta principalmente de frutos de árboles de la familia del aguacate y ayuda a dispersar sus semillas por la montaña.",
+          "curiosidad_6_7": "Los machos tienen plumas verdes larguísimas en la cola.",
+          "curiosidad_8_10": "Después de tragar frutos enteros, expulsa las semillas lejos del árbol original y ayuda a regenerar el bosque nuboso.",
+          "pistas_6_7": [
+            "Soy un ave verde y roja muy brillante.",
+            "Vivo en montañas con muchas nubes.",
+            "Como frutos del bosque."
+          ],
+          "pistas_8_10": [
+            "Habito en los bosques nubosos de México y Centroamérica.",
+            "Los machos tenemos plumas muy largas de color verde esmeralda.",
+            "Me alimento sobre todo de frutos de la familia del aguacate."
+          ],
+          "refuerzoAlimento": "¡Acertaste! El quetzal come frutos del bosque nuboso.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del quetzal resplandeciente (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; Cornell Lab of Ornithology",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Diferenciar longitud corporal frente a longitud total con plumas de la cola."
+          }
+        },
+        {
+          "id": "aguila-harpia",
+          "nombre": "Águila harpía",
+          "cientifico": "Harpia harpyja",
+          "grupo": "ave",
+          "grupoNombre": "Ave",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Árboles más altos de las selvas de México, Centroamérica y Sudamérica",
+          "dietaCategoria": "otros-animales",
+          "dietaTexto": "Animales que viven en las copas de los árboles",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "nino",
+          "colorFondo": "#ECEFF1",
+          "icono": "🦅",
+          "texto_6_7": "El águila harpía es un ave enorme que vive en lo más alto de los árboles. Tiene plumas en la cabeza que levanta como una corona. Vuela entre las ramas con mucha precisión.",
+          "texto_8_10": "El águila harpía es una de las aves rapaces más grandes y potentes de las selvas americanas. Construye nidos gigantes en los árboles más altos del bosque y tiene unas garras muy fuertes. Sus alas anchas y su cola larga le permiten maniobrar con agilidad entre las copas de los árboles.",
+          "curiosidad_6_7": "Cuando escucha un sonido, levanta las plumas de su cabeza como una corona.",
+          "curiosidad_8_10": "Las plumas de su cabeza forman un disco facial que, además de parecer una corona, le ayuda a dirigir los sonidos hacia sus oídos.",
+          "pistas_6_7": [
+            "Soy un ave enorme que vive en lo más alto.",
+            "Tengo plumas en la cabeza que parecen una corona.",
+            "Vuelo con agilidad entre las ramas."
+          ],
+          "pistas_8_10": [
+            "Soy una de las aves rapaces más potentes de América.",
+            "Construyo nidos enormes en los árboles más altos de la selva.",
+            "Tengo alas anchas y garras muy fuertes."
+          ],
+          "refuerzoAlimento": "¡Exacto! El águila harpía es un ave rapaz que se alimenta de otros animales de las copas.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del águila harpía (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; Cornell Lab of Ornithology; The Peregrine Fund",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar envergadura alar y diferencia de peso entre macho y hembra."
+          }
+        },
+        {
+          "id": "tucan",
+          "nombre": "Tucán pico iris",
+          "cientifico": "Ramphastos sulfuratus",
+          "grupo": "ave",
+          "grupoNombre": "Ave",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Selvas de México, Centroamérica y norte de Sudamérica",
+          "dietaCategoria": "frutas",
+          "dietaTexto": "Frutas tropicales sobre todo",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "nino",
+          "colorFondo": "#FFF9C4",
+          "icono": "🐦",
+          "texto_6_7": "Este tucán tiene un pico gigante lleno de colores como el verde, el naranja y el rojo. Aunque parece muy pesado, en realidad es ligero por dentro. Come muchas frutas de los árboles.",
+          "texto_8_10": "El tucán pico iris habita en las selvas de México, Centroamérica y el norte de Sudamérica. Su enorme pico colorido es hueco y ligero por dentro, y le sirve tanto para alcanzar frutas en ramas finas como para regular la temperatura de su cuerpo. Suele vivir en pequeños grupos que se comunican con sonidos fuertes.",
+          "curiosidad_6_7": "Su pico es muy grande, pero casi no pesa porque es hueco por dentro.",
+          "curiosidad_8_10": "Además de ayudarle a alcanzar frutos lejanos, su pico libera calor cuando hace mucho bochorno en la selva.",
+          "pistas_6_7": [
+            "Tengo un pico enorme de muchos colores.",
+            "Mi pico es ligero por dentro.",
+            "Me encantan las frutas de los árboles."
+          ],
+          "pistas_8_10": [
+            "Vivo en pequeños grupos en selvas de México, Centroamérica y el norte de Sudamérica.",
+            "Mi pico colorido me ayuda a regular el calor corporal.",
+            "Alcanzo frutas en ramas muy finas gracias a mi pico largo."
+          ],
+          "refuerzoAlimento": "¡Muy bien! El tucán pico iris usa su pico largo para alcanzar frutas.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del tucán pico iris (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; Cornell Lab of Ornithology; CONABIO",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar longitud total frente a longitud del pico."
+          }
+        },
+        {
+          "id": "hoatzin",
+          "nombre": "Hoatzín",
+          "cientifico": "Opisthocomus hoazin",
+          "grupo": "ave",
+          "grupoNombre": "Ave",
+          "regiones": [
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Orillas de ríos y selvas inundables de Sudamérica",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Hojas y brotes de plantas junto a los ríos",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "nino",
+          "colorFondo": "#FBE9E7",
+          "icono": "🪶",
+          "texto_6_7": "El hoatzín es un ave poco conocida que vive junto a los ríos de la Amazonia. Tiene una cresta despeinada en la cabeza y come hojas. Sus polluelos tienen pequeñas garras en las alas para trepar.",
+          "texto_8_10": "El hoatzín habita en las selvas inundables de Sudamérica y es una de las aves más singulares del mundo. A diferencia de casi todas las demás aves, se alimenta principalmente de hojas que digiere mediante fermentación, de forma parecida a las vacas. Además, sus crías nacen con dos pequeñas garras en cada ala que utilizan para trepar por las ramas antes de aprender a volar.",
+          "curiosidad_6_7": "Sus crías nacen con dos uñitas en cada ala para trepar por las ramas.",
+          "curiosidad_8_10": "Es una de las poquísimas aves cuyas crías tienen garras funcionales en las alas para escalar ramas antes de poder volar.",
+          "pistas_6_7": [
+            "Soy un ave con una cresta despeinada.",
+            "Como hojas junto a los ríos de Sudamérica.",
+            "Mis polluelos tienen garras pequeñas en las alas."
+          ],
+          "pistas_8_10": [
+            "Vivo en selvas inundables de la Amazonia y el Orinoco.",
+            "Digiero hojas por fermentación, algo rarísimo en las aves.",
+            "Mis crías trepan ramas usando dos garras en cada ala."
+          ],
+          "refuerzoAlimento": "¡Bravo! El hoatzín es un ave muy especial que se alimenta sobre todo de hojas.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del hoatzín (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; Cornell Lab of Ornithology",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar edad a la que los polluelos pierden las garras alares."
+          }
+        },
+        {
+          "id": "basilisco",
+          "nombre": "Basilisco común",
+          "cientifico": "Basiliscus basiliscus",
+          "grupo": "reptil",
+          "grupoNombre": "Reptil",
+          "regiones": [
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Ríos y zonas húmedas de Centroamérica y noroeste de Sudamérica",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Insectos, pequeñas frutas y plantas",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "nino",
+          "colorFondo": "#E8F5E9",
+          "icono": "🦎",
+          "texto_6_7": "El basilisco es un lagarto que vive cerca de los ríos en la selva. Cuando necesita escapar rápido, puede correr sobre el agua sin hundirse. Come insectos, frutas y pequeñas plantas.",
+          "texto_8_10": "El basilisco común vive en las zonas húmedas de Centroamérica y el noroeste de Sudamérica, siempre cerca del agua. Es famoso por su capacidad de correr tramos cortos sobre la superficie de ríos y charcas usando sus patas traseras, que tienen escamas especiales que le ayudan a impulsarse antes de hundirse.",
+          "curiosidad_6_7": "Cuando corre muy rápido, puede avanzar por encima del agua sin hundirse.",
+          "curiosidad_8_10": "Sus dedos traseros tienen escamas que se abren al pisar el agua y crean una pequeña bolsa de aire que le permite correr varios metros sobre la superficie.",
+          "pistas_6_7": [
+            "Soy un lagarto que vive cerca de los ríos.",
+            "Puedo correr sobre el agua sin hundirme.",
+            "Como insectos y pequeñas frutas."
+          ],
+          "pistas_8_10": [
+            "Soy un reptil de Centroamérica y el noroeste de Sudamérica.",
+            "Tengo escamas especiales en las patas traseras para correr sobre el agua.",
+            "Soy omnívoro y como muchos insectos."
+          ],
+          "refuerzoAlimento": "¡Exacto! El basilisco come insectos además de frutas y pequeñas plantas.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del basilisco común (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; STRI; artículo científico de locomoción",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar longitud cabeza-cuerpo frente a longitud total con cola."
+          }
+        },
+        {
+          "id": "rana-dardo",
+          "nombre": "Rana dardo dorada",
+          "cientifico": "Phyllobates terribilis",
+          "grupo": "anfibio",
+          "grupoNombre": "Anfibio",
+          "regiones": [
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Suelo húmedo de selvas muy lluviosas de Colombia (Sudamérica)",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Pequeños insectos y hormigas de la selva",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#FFFDE7",
+          "icono": "🐸",
+          "texto_6_7": "Esta rana es muy pequeña y tiene un color amarillo brillante. Vive en el suelo húmedo de la selva de Colombia. Su color avisa a otros animales de que su piel tiene veneno.",
+          "texto_8_10": "La rana dardo dorada habita únicamente en una zona reducida de selva muy lluviosa en Colombia. Su llamativo color amarillo funciona como una señal de aviso para otros animales, ya que su piel produce sustancias tóxicas. Obtiene ese veneno a partir de los pequeños insectos y hormigas que come en libertad.",
+          "curiosidad_6_7": "Su color amarillo brillante sirve de aviso para que nadie la moleste.",
+          "curiosidad_8_10": "Su veneno no lo fabrica desde cero: proviene de las sustancias que contienen los pequeños insectos que come en la selva.",
+          "pistas_6_7": [
+            "Soy una rana muy pequeña de color amarillo brillante.",
+            "Vivo en la selva lluviosa de Colombia.",
+            "Como pequeños insectos y hormigas."
+          ],
+          "pistas_8_10": [
+            "Soy un anfibio que vive en una pequeña zona muy lluviosa de Colombia.",
+            "Mi color amarillo avisa de que mi piel es tóxica.",
+            "Obtengo esas sustancias de los insectos que como en libertad."
+          ],
+          "refuerzoAlimento": "¡Muy bien! La rana dardo dorada come pequeños insectos y hormigas.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la rana dardo dorada (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; AmphibiaWeb; Instituto Humboldt",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar longitud exacta en milímetros y año de evaluación UICN."
+          }
+        },
+        {
+          "id": "coqui",
+          "nombre": "Coquí común",
+          "cientifico": "Eleutherodactylus coqui",
+          "grupo": "anfibio",
+          "grupoNombre": "Anfibio",
+          "regiones": [
+            "caribe"
+          ],
+          "dondeViveTexto": "Selvas húmedas de Puerto Rico (Caribe)",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Insectos y arañas diminutas",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#E0F7FA",
+          "icono": "🎵",
+          "texto_6_7": "El coquí es una ranita diminuta que vive en las selvas de Puerto Rico. Se llama así porque por la noche canta haciendo un sonido parecido a «co-quí». Vive entre las hojas y se alimenta de insectos.",
+          "texto_8_10": "El coquí común es un anfibio emblemático de las selvas tropicales de Puerto Rico, en el Caribe. Los machos emiten su característico canto «co-quí» al caer la noche para comunicarse. A diferencia de la mayoría de las ranas, sus huevos se desarrollan en lugares húmedos fuera del agua y de ellos nacen directamente ranitas diminutas, sin pasar por la fase de renacuajo nadador.",
+          "curiosidad_6_7": "De sus huevos salen directamente ranitas diminutas, sin ser renacuajos.",
+          "curiosidad_8_10": "A diferencia de casi todas las ranas, el coquí no tiene fase de renacuajo nadador: del huevo nace ya una ranita en miniatura.",
+          "pistas_6_7": [
+            "Soy una ranita diminuta del Caribe.",
+            "Por la noche canto haciendo «co-quí».",
+            "Vivo entre las hojas y como insectos."
+          ],
+          "pistas_8_10": [
+            "Soy un anfibio emblemático de Puerto Rico.",
+            "Mis huevos se desarrollan fuera del agua sin fase de renacuajo nadador.",
+            "Los machos cantamos «co-quí» al anochecer."
+          ],
+          "refuerzoAlimento": "¡Correcto! El coquí se alimenta de pequeños insectos por la noche.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando su ficha oficial en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del coquí común (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; AmphibiaWeb; US Forest Service (El Yunque)",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar rango de tamaño en milímetros y año UICN."
+          }
+        },
+        {
+          "id": "mariposa-morfo",
+          "nombre": "Mariposa morfo azul",
+          "cientifico": "Morpho menelaus",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Claros y senderos de las selvas de Centroamérica y Sudamérica",
+          "dietaCategoria": "frutas",
+          "dietaTexto": "Jugo de frutas muy maduras",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#E3F2FD",
+          "icono": "🦋",
+          "texto_6_7": "La mariposa morfo tiene unas alas grandes de color azul brillante por arriba. Cuando las cierra, se ve marrón y se camufla como una hoja seca. Bebe el jugo de las frutas muy maduras.",
+          "texto_8_10": "La mariposa morfo azul vuela por los claros y senderos de las selvas de Centroamérica y Sudamérica. El azul metálico de sus alas no se debe a un pigmento, sino a unas escamas microscópicas que reflejan la luz. Cuando se posa y cierra las alas, muestra tonos marrones con dibujos en forma de ojos que la ayudan a pasar desapercibida.",
+          "curiosidad_6_7": "Cuando cierra las alas parece una hoja seca marrón para esconderse.",
+          "curiosidad_8_10": "Sus alas no tienen pintura azul: el color aparece porque sus escamas microscópicas reflejan la luz como pequeños espejos.",
+          "pistas_6_7": [
+            "Tengo alas grandes de color azul brillante.",
+            "Si cierro las alas parezco una hoja seca.",
+            "Bebo el jugo de frutas muy maduras."
+          ],
+          "pistas_8_10": [
+            "Soy un insecto de las selvas de Centroamérica y Sudamérica.",
+            "Mi color azul metálico se produce por escamas que reflejan la luz.",
+            "Me alimento del jugo de frutas maduras."
+          ],
+          "refuerzoAlimento": "¡Genial! La mariposa morfo azul bebe el jugo de frutas muy maduras.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion_6_7": "Estamos comprobando si aparece en la Lista Roja de la UICN.",
+            "explicacion_8_10": "Pendiente de comprobar si Morpho menelaus cuenta con evaluación en la Lista Roja de la UICN o figura como No Evaluada (NE)."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la mariposa morfo azul (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Animal Diversity Web; artículos entomológicos revisados; UICN",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Comprobar envergadura alar exacta y si existe evaluación UICN."
+          }
+        },
+        {
+          "id": "abeja-melipona",
+          "nombre": "Abeja sin aguijón maya",
+          "cientifico": "Melipona beecheii",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico",
+            "centroamerica"
+          ],
+          "dondeViveTexto": "Selvas húmedas del sureste de México y Centroamérica",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Néctar y polen de flores de la selva",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#FFF8E1",
+          "icono": "🐝",
+          "texto": "La abeja sin aguijón maya vive en colonias dentro de troncos huecos en las selvas de México y Centroamérica. Como su nombre indica, no tiene aguijón para picar, pero es una trabajadora incansable que poliniza muchísimas flores y produce una miel muy apreciada desde hace siglos.",
+          "curiosidad": "No guarda su miel en panales hexagonales como la abeja común, sino en pequeños recipientes de cera con forma de tinaja.",
+          "pistas": [
+            "Vivo en troncos huecos de las selvas de México.",
+            "No tengo aguijón para picar.",
+            "Guardo mi miel en pequeñas vasijas de cera."
+          ],
+          "refuerzoAlimento": "¡Exacto! Esta abeja se alimenta del néctar y el polen de las flores y plantas de la selva.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la abeja sin aguijón maya (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; UNAM; artículos entomológicos revisados",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar longitud corporal en milímetros y si cuenta con evaluación UICN."
+          }
+        },
+        {
+          "id": "hormiga-arriera-mexicana",
+          "nombre": "Hormiga arriera mexicana",
+          "cientifico": "Atta mexicana",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico",
+            "centroamerica"
+          ],
+          "dondeViveTexto": "Selvas y bosques húmedos de México y parte de Centroamérica",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Hongo que cultiva bajo tierra usando trozos de hojas",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#EFEBE9",
+          "icono": "🐜",
+          "texto": "La hormiga arriera mexicana forma largas filas por el suelo y los troncos cargando trozos de hojas mucho más grandes que ella. No se come esas hojas directamente: las lleva a su hormiguero subterráneo para cultivar un hongo especial del que se alimenta toda la colonia.",
+          "curiosidad": "Es una de las agricultoras más antiguas de la naturaleza: cultiva su propio alimento bajo tierra en cámaras húmedas.",
+          "pistas": [
+            "Camino en filas largas cargando trozos de hojas verdes.",
+            "Vivo en grandes hormigueros bajo tierra.",
+            "Uso las hojas para cultivar un hongo que me sirve de comida."
+          ],
+          "refuerzoAlimento": "¡Muy bien! Corta hojas y plantas para cultivar el hongo que alimenta a toda la colonia.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la hormiga arriera mexicana (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; AntWeb; artículos entomológicos revisados",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar rango de tamaño entre obreras y soldados y comprobar estado UICN."
+          }
+        },
+        {
+          "id": "mariposa-alas-cristal",
+          "nombre": "Mariposa alas de cristal",
+          "cientifico": "Greta oto",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico",
+            "centroamerica"
+          ],
+          "dondeViveTexto": "Selvas húmedas y bosques nubosos de México y Centroamérica",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Néctar de flores de plantas selváticas",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#E3F2FD",
+          "icono": "🦋",
+          "texto": "La mariposa alas de cristal parece mágica porque la mayor parte de sus alas es completamente transparente, con solo un borde marrón o anaranjado. Gracias a esa transparencia, se confunde con el fondo de la selva mientras vuela buscando flores.",
+          "curiosidad": "Sus alas apenas reflejan la luz gracias a unas diminutas estructuras microscópicas que evitan brillos delatores.",
+          "pistas": [
+            "Mis alas son casi transparentes como el vidrio.",
+            "Solo tengo color en los bordes de las alas.",
+            "Vuelo por las selvas húmedas buscando néctar de flores."
+          ],
+          "refuerzoAlimento": "¡Correcto! Esta mariposa se alimenta del néctar de las flores y plantas de la selva.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la mariposa alas de cristal (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; Butterflies and Moths of North America; artículos revisados",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar envergadura alar exacta y estado UICN."
+          }
+        },
+        {
+          "id": "mariposa-cuatro-espejos",
+          "nombre": "Mariposa cuatro espejos",
+          "cientifico": "Rothschildia orizaba",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico",
+            "centroamerica"
+          ],
+          "dondeViveTexto": "Bosques húmedos y selvas de montaña de México y Centroamérica",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Hojas de árboles cuando es oruga",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#FBE9E7",
+          "icono": "🦋",
+          "texto": "La mariposa cuatro espejos es una polilla nocturna de gran tamaño con alas de tonos marrones y rojizos. En cada una de sus cuatro alas tiene una pequeña ventana transparente con forma de triángulo o gota que parece un pequeño espejo.",
+          "curiosidad": "Cuando llega a ser adulta no se alimenta: vive gracias a la energía que acumuló comiendo hojas cuando era oruga.",
+          "pistas": [
+            "Soy una polilla nocturna muy grande.",
+            "Tengo cuatro pequeñas ventanas transparentes en las alas.",
+            "De oruga como muchas hojas para guardar energía."
+          ],
+          "refuerzoAlimento": "¡Genial! Cuando es oruga come hojas de árboles para crecer y guardar toda su energía.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la mariposa cuatro espejos (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; Butterflies and Moths of North America",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar rango de envergadura alar y comprobar si figura en UICN."
+          }
+        },
+        {
+          "id": "escarabajo-rinoceronte-mexicano",
+          "nombre": "Escarabajo rinoceronte mexicano",
+          "cientifico": "Dynastes hyllus",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico",
+            "centroamerica"
+          ],
+          "dondeViveTexto": "Bosques húmedos y selvas de México y norte de Centroamérica",
+          "dietaCategoria": "frutas",
+          "dietaTexto": "Savia de árboles y frutas muy maduras",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#F3E5F5",
+          "icono": "🪲",
+          "texto": "El escarabajo rinoceronte mexicano tiene un caparazón amarillento con manchas oscuras. Los machos desarrollan grandes cuernos en la cabeza y el tórax que usan para empujarse suavemente en las ramas cuando compiten, sin hacerse daño grave.",
+          "curiosidad": "A pesar de su aspecto imponente con cuernos, es un insecto inofensivo para las personas que se alimenta de savia y fruta.",
+          "pistas": [
+            "Los machos de mi especie tenemos grandes cuernos.",
+            "Mi caparazón es amarillento con manchas oscuras.",
+            "Me gustan la savia de los árboles y las frutas maduras."
+          ],
+          "refuerzoAlimento": "¡Acertaste! Este escarabajo bebe savia y come frutas muy maduras.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del escarabajo rinoceronte mexicano (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; colecciones entomológicas universitarias",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar longitud máxima de machos con cuerno y estado UICN."
+          }
+        },
+        {
+          "id": "escarabajo-joya-verde",
+          "nombre": "Escarabajo joya verde",
+          "cientifico": "Chrysina macropus",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico"
+          ],
+          "dondeViveTexto": "Bosques nubosos y selvas de montaña de México",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Hojas y brotes tiernos de árboles",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#E8F5E9",
+          "icono": "🪲",
+          "texto": "El escarabajo joya verde habita en los bosques húmedos de montaña de México. Su cuerpo brilla con un color verde esmeralda intenso y patas con reflejos metálicos, lo que le ayuda a camuflarse entre las hojas mojadas por la niebla.",
+          "curiosidad": "Su brillo metálico funciona como un espejo natural que confunde a las aves entre las gotas de lluvia de las hojas.",
+          "pistas": [
+            "Vivo en bosques húmedos de montaña de México.",
+            "Mi caparazón brilla como una joya de color verde esmeralda.",
+            "Me alimento de hojas y brotes tiernos."
+          ],
+          "refuerzoAlimento": "¡Muy bien! El escarabajo joya verde come hojas y brotes en los árboles.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del escarabajo joya verde (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; artículos entomológicos sobre el género Chrysina",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar longitud exacta y comprobar evaluación UICN."
+          }
+        },
+        {
+          "id": "caballito-helicoptero",
+          "nombre": "Caballito del diablo helicóptero",
+          "cientifico": "Megaloprepus caerulatus",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Interior de selvas húmedas desde México hasta Sudamérica",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Arañas y pequeños insectos que atrapa al vuelo",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#E0F7FA",
+          "icono": "🪰",
+          "texto": "El caballito del diablo helicóptero es uno de los odonatos más grandes del planeta. Sus cuatro alas largas tienen bandas azules y blancas que se mueven de forma independiente, permitiéndole quedarse quieto en el aire como un helicóptero.",
+          "curiosidad": "Se acerca volando despacio a las telarañas para atrapar arañas directamente sin quedar pegado en la tela.",
+          "pistas": [
+            "Puedo quedarme quieto en el aire como un helicóptero.",
+            "Tengo cuatro alas larguísimas con manchas azules.",
+            "Cazo arañas y pequeños insectos en la selva."
+          ],
+          "refuerzoAlimento": "¡Exacto! Es un cazador aéreo que atrapa arañas y pequeños insectos.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del caballito del diablo helicóptero (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; Smithsonian Tropical Research Institute (STRI)",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar envergadura alar exacta y año de evaluación UICN."
+          }
+        },
+        {
+          "id": "insecto-cacahuete",
+          "nombre": "Insecto cacahuete o machaca",
+          "cientifico": "Fulgora laternaria",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Troncos de árboles en selvas de México, Centroamérica y Sudamérica",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Savia de árboles y plantas de la selva",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#FFF3E0",
+          "icono": "🦗",
+          "texto": "El insecto cacahuete tiene una cabeza hueca y alargada que recuerda a un cacahuete o a la cabeza de un pequeño lagarto. Pasa el día pegado a la corteza de los árboles bebiendo savia y, si se siente en peligro, abre las alas para mostrar dos grandes manchas con forma de ojos.",
+          "curiosidad": "Aunque existen leyendas sobre él, es totalmente inofensivo y no tiene veneno ni muerde a las personas.",
+          "pistas": [
+            "Mi cabeza alargada parece un cacahuete.",
+            "Bebo savia de los árboles de la selva.",
+            "Si me asusto, abro las alas para enseñar dos ojos falsos."
+          ],
+          "refuerzoAlimento": "¡Correcto! Se alimenta de la savia de los árboles y plantas selváticas.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del insecto cacahuete (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; Animal Diversity Web; artículos entomológicos revisados",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar longitud corporal y envergadura alar exacta."
+          }
+        },
+        {
+          "id": "mariposa-buho-gigante",
+          "nombre": "Mariposa búho gigante",
+          "cientifico": "Caligo memnon",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Sotobosque de selvas húmedas de México, Centroamérica y norte de Sudamérica",
+          "dietaCategoria": "frutas",
+          "dietaTexto": "Jugo de frutas muy maduras caídas en el suelo",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#EFEBE9",
+          "icono": "🦋",
+          "texto": "La mariposa búho gigante vuela sobre todo al amanecer y al atardecer entre las sombras de la selva. Cuando cierra sus grandes alas, muestra dos enormes círculos oscuros rodeados de amarillo que imitan los ojos de un búho para asustar a lagartijas y aves.",
+          "curiosidad": "Suele volar cuando el sol está muy bajo, momento en que muchos de sus depredadores descansan.",
+          "pistas": [
+            "Tengo dos manchas enormes en las alas que parecen ojos de búho.",
+            "Prefiero volar al amanecer y al atardecer.",
+            "Me encanta el jugo de las frutas maduras."
+          ],
+          "refuerzoAlimento": "¡Muy bien! La mariposa búho gigante bebe el jugo de frutas muy maduras.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la mariposa búho gigante (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; Butterflies and Moths of North America",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar envergadura alar exacta y estado UICN."
+          }
+        },
+        {
+          "id": "polilla-bruja-negra",
+          "nombre": "Polilla bruja negra",
+          "cientifico": "Ascalapha odorata",
+          "grupo": "insecto",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "caribe",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Selvas y bosques húmedos de México, Centroamérica, Caribe y Sudamérica",
+          "dietaCategoria": "frutas",
+          "dietaTexto": "Jugo de frutas maduras y néctar",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#ECEFF1",
+          "icono": "🦋",
+          "texto": "La polilla bruja negra es una de las polillas más grandes que vuelan de noche por las selvas mexicanas. Sus alas oscuras tienen reflejos morados y dibujos ondulados que le permiten esconderse en los troncos durante el día.",
+          "curiosidad": "Es completamente inofensiva y ayuda a polinizar plantas nocturnas mientras busca jugo de fruta.",
+          "pistas": [
+            "Soy una polilla nocturna muy grande de color oscuro.",
+            "Durante el día descanso escondida en troncos y paredes.",
+            "Bebo jugo de frutas maduras y néctar."
+          ],
+          "refuerzoAlimento": "¡Genial! La polilla bruja negra se alimenta de jugo de frutas maduras y néctar.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la polilla bruja negra (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; Butterflies and Moths of North America",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar rango de envergadura alar y comprobar estado UICN."
+          }
+        }
+      ]
+    },
+    {
+      "id": "insectos-y-aracnidos",
+      "nombre": "Insectos, arañas y bichos raros",
+      "introExplorar": "Bajo las hojas y en las ramas de las selvas de América vive un universo en miniatura: arañas gigantes, escorpiones que brillan en la oscuridad, insectos joya y gusanos que parecen de otro planeta.",
+      "introCuidar": "Aunque a veces nos den impresión, los insectos, arañas y gusanos son los grandes recicladores y polinizadores de la selva. Sin ellos, el bosque no podría sobrevivir.",
+      "regiones": [
+        {
+          "id": "mexico",
+          "nombre": "México",
+          "descripcion": "Selvas húmedas y bosques nubosos donde viven arañas saltarinas translúcidas, escorpiones nocturnos y escarabajos metálicos."
+        },
+        {
+          "id": "centroamerica",
+          "nombre": "Centroamérica",
+          "descripcion": "Bosques lluviosos repletos de vida nocturna: gusanos de terciopelo, arañas lanzadoras de red y escorpiones de corteza."
+        },
+        {
+          "id": "caribe",
+          "nombre": "Caribe",
+          "descripcion": "Selvas insulares cálidas con escorpiones nocturnos, escarabajos luminosos y arañas de seda dorada."
+        },
+        {
+          "id": "sudamerica",
+          "nombre": "Sudamérica",
+          "descripcion": "En la Amazonia y el Chocó habitan algunos de los invertebrados más grandes y sorprendentes del planeta, como la tarántula Goliat."
+        }
+      ],
+      "grupos": [
+        {
+          "id": "todos",
+          "nombre": "Todos",
+          "icono": "🌍"
+        },
+        {
+          "id": "insecto",
+          "nombre": "Insectos",
+          "icono": "🪲"
+        },
+        {
+          "id": "aracnido",
+          "nombre": "Arácnidos",
+          "icono": "🕷️"
+        },
+        {
+          "id": "invertebrado",
+          "nombre": "Otros invertebrados",
+          "icono": "🪱"
+        },
+        {
+          "id": "aracnidos",
+          "nombre": "Arañas",
+          "icono": "🕷️"
+        },
+        {
+          "id": "insectos",
+          "nombre": "Insectos",
+          "icono": "🪲"
+        }
+      ],
+      "alimentosOpciones": [
+        {
+          "id": "insectos",
+          "etiqueta": "Insectos y pequeños bichos",
+          "icono": "🦗"
+        },
+        {
+          "id": "hojas",
+          "etiqueta": "Hojas secas y plantas",
+          "icono": "🍃"
+        },
+        {
+          "id": "frutas",
+          "etiqueta": "Frutas y savia",
+          "icono": "🥭"
+        },
+        {
+          "id": "otros-animales",
+          "etiqueta": "Pequeños animales",
+          "icono": "🐸"
+        }
+      ],
+      "accionesCuidar": [
+        {
+          "icono": "🔍",
+          "titulo": "Observa sin molestar",
+          "texto": "Si encuentras una araña o un escarabajo en la naturaleza, míralo con curiosidad y déjalo seguir su camino."
+        },
+        {
+          "icono": "🍂",
+          "titulo": "Respeta la hojarasca",
+          "texto": "Las hojas secas y los troncos caídos son la casa y la despensa de miles de insectos, milpiés y gusanos."
+        },
+        {
+          "icono": "🌸",
+          "titulo": "Cuida las flores",
+          "texto": "Plantar flores locales en balcones o jardines ayuda a abejas, mariposas y otros polinizadores."
+        },
+        {
+          "icono": "💡",
+          "titulo": "Apaga luces innecesarias",
+          "texto": "Demasiada luz artificial por la noche desorienta a polillas, escarabajos y animales nocturnos."
+        }
+      ],
+      "animales": [
+        {
+          "id": "gusano-terciopelo",
+          "nombre": "Gusano de terciopelo",
+          "cientifico": "Epiperipatus biolleyi",
+          "grupo": "invertebrado",
+          "grupoNombre": "Otro invertebrado (onicóforo)",
+          "regiones": [
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Suelo húmedo y troncos podridos de Centroamérica y Sudamérica",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Pequeños insectos y otros invertebrados del suelo",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#F3E5F5",
+          "icono": "🪱",
+          "texto": "Parece sacado de otro planeta, pero es un animal real y antiquísimo de la selva. Tiene el cuerpo cubierto de una piel aterciopelada y decenas de patitas blandas. Sale de noche por el suelo húmedo para cazar.",
+          "curiosidad": "Para atrapar a sus presas, dispara dos chorros de baba pegajosa que se endurecen al instante como una red.",
+          "pistas": [
+            "Tengo piel de terciopelo y muchas patitas blandas.",
+            "Salgo de noche por el suelo húmedo de la selva.",
+            "Cazo disparando un chorro de baba pegajosa."
+          ],
+          "refuerzoAlimento": "¡Exacto! El gusano de terciopelo caza pequeños insectos usando su baba pegajosa.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa en la Lista Roja de la UICN."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del gusano de terciopelo (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Lista Roja UICN; Smithsonian Tropical Research Institute (STRI)",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar longitud exacta en cm y evaluación UICN vigente."
+          },
+          "juegoHogar": {
+            "intro": "El gusano de terciopelo necesita mucha humedad para no secarse. ¡Prepárale su refugio!",
+            "escena": "tronco-terciopelo",
+            "mensajeFinal": "¡Estupendo! Bajo un tronco húmedo con musgo, el gusano de terciopelo está a salvo y fresquito.",
+            "pasos": [
+              {
+                "pregunta": "¿Qué necesita tener siempre su escondite?",
+                "opciones": [
+                  {
+                    "icono": "💧",
+                    "texto": "Mucha humedad y sombra",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "🌵",
+                    "texto": "Tierra seca de desierto",
+                    "correcta": false,
+                    "pista": "Si se seca pierde agua muy rápido y no puede vivir ahí."
+                  },
+                  {
+                    "icono": "🔥",
+                    "texto": "Rocas muy calientes al sol",
+                    "correcta": false,
+                    "pista": "Necesita frescor y sombra."
+                  }
+                ]
+              },
+              {
+                "pregunta": "¿Dónde le gusta esconderse durante el día?",
+                "opciones": [
+                  {
+                    "icono": "🪵",
+                    "texto": "Dentro de troncos viejos con musgo",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "✈️",
+                    "texto": "Volando entre las nubes",
+                    "correcta": false,
+                    "pista": "No tiene alas: camina despacito con sus patas blanditas."
+                  },
+                  {
+                    "icono": "🧊",
+                    "texto": "Encima de un bloque de hielo",
+                    "correcta": false,
+                    "pista": "Vive en bosques templados o tropicales, no en el hielo."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "milpies-selva",
+          "nombre": "Milpiés gigante de selva",
+          "cientifico": "Orthoporus spp.",
+          "grupo": "invertebrado",
+          "grupoNombre": "Otro invertebrado (miriápodo)",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Hojarasca y suelo húmedo de selvas de México, Centroamérica y Sudamérica",
+          "dietaCategoria": "hojas",
+          "dietaTexto": "Hojas secas, madera en descomposición y restos vegetales",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#EFEBE9",
+          "icono": "🐛",
+          "texto": "Este milpiés recorre el suelo de la selva moviendo sus patas en olas coordinadas. Es un gran reciclador del bosque: se alimenta de hojas secas y madera caída, ayudando a que la tierra sea fértil.",
+          "curiosidad": "Cuando se asusta, se enrolla formando una espiral dura para proteger sus patas y su cabeza.",
+          "pistas": [
+            "Muevo muchísimas patas haciendo olas coordinadas.",
+            "Me enrollo en espiral si me asusto.",
+            "Reciclo hojas secas y madera caída del suelo."
+          ],
+          "refuerzoAlimento": "¡Muy bien! Los milpiés son recicladores que comen hojas secas y restos de plantas.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación pendiente de verificación según especie concreta."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del milpiés gigante de selva (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "CONABIO; colecciones entomológicas universitarias",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Definir especie concreta representativa y confirmar longitud media."
+          }
+        },
+        {
+          "id": "planaria-terrestre",
+          "nombre": "Planaria terrestre de selva",
+          "cientifico": "Familia Geoplanidae",
+          "grupo": "invertebrado",
+          "grupoNombre": "Otro invertebrado (platelminto)",
+          "regiones": [
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Suelo muy húmedo bajo hojas y troncos en Centroamérica y Sudamérica",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Pequeños invertebrados del suelo húmedo",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#E0F2F1",
+          "icono": "🪱",
+          "texto": "La planaria terrestre es un gusano plano de colores llamativos que se desliza suavemente sobre el suelo húmedo de la selva. Necesita vivir en lugares con mucha humedad para que su cuerpo no se seque.",
+          "curiosidad": "Tiene una capacidad asombrosa para regenerar partes de su propio cuerpo si sufre una herida.",
+          "pistas": [
+            "Soy un gusano plano de colores vivos.",
+            "Me deslizo por el suelo húmedo bajo los troncos.",
+            "Puedo regenerar partes de mi cuerpo si me hiero."
+          ],
+          "refuerzoAlimento": "¡Correcto! Se alimenta de pequeños invertebrados que encuentra en el suelo húmedo.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación pendiente de verificación."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la planaria terrestre (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Artículos zoológicos revisados sobre Geoplanidae neotropicales",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Seleccionar especie concreta y verificar tamaño en cm."
+          }
+        },
+        {
+          "id": "tarantula-goliat",
+          "nombre": "Tarántula Goliat",
+          "cientifico": "Theraphosa blondi",
+          "grupo": "aracnido",
+          "grupoNombre": "Arácnido",
+          "regiones": [
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Madrigueras en el suelo húmedo de la selva amazónica (Sudamérica)",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Insectos grandes, lombrices y pequeños animales del suelo",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#EFEBE9",
+          "icono": "🕷️",
+          "texto": "La tarántula Goliat es una de las arañas más grandes y pesadas del mundo. Vive en madrigueras excavadas en el suelo húmedo del norte de Sudamérica y sale principalmente de noche a buscar alimento.",
+          "curiosidad": "Cuando se siente amenazada, frota sus patas para producir un sonido parecido a un silbido que avisa a otros animales.",
+          "pistas": [
+            "Soy una de las arañas más grandes del planeta.",
+            "Vivo en madrigueras en la selva amazónica.",
+            "Puedo hacer un sonido frotando mis patas."
+          ],
+          "refuerzoAlimento": "¡Genial! Se alimenta sobre todo de insectos grandes y pequeños animales del suelo.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación y año de evaluación pendientes de verificación directa."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la tarántula Goliat (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "World Spider Catalog; National Museum of Natural History; UICN",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar envergadura de patas y peso máximo en fuente científica."
+          },
+          "juegoHogar": {
+            "intro": "La tarántula Goliat necesita una madriguera cómoda en el suelo de la selva.",
+            "escena": "madriguera-tarantula",
+            "mensajeFinal": "¡Perfecto! Una madriguera húmeda entre raíces es el hogar ideal para la tarántula Goliat.",
+            "pasos": [
+              {
+                "pregunta": "¿Dónde hace su madriguera la tarántula Goliat?",
+                "opciones": [
+                  {
+                    "icono": "🕳️",
+                    "texto": "En un túnel bajo raíces y hojas",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "☁️",
+                    "texto": "En lo más alto de un árbol",
+                    "correcta": false,
+                    "pista": "Es demasiado grande y pesada para vivir en las copas altas."
+                  },
+                  {
+                    "icono": "🏖️",
+                    "texto": "En la arena seca de una playa",
+                    "correcta": false,
+                    "pista": "Necesita un lugar húmedo en la selva."
+                  }
+                ]
+              },
+              {
+                "pregunta": "¿Cuándo sale a explorar y buscar comida?",
+                "opciones": [
+                  {
+                    "icono": "🌙",
+                    "texto": "Por la noche",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "☀️",
+                    "texto": "Al mediodía con mucho calor",
+                    "correcta": false,
+                    "pista": "De día prefiere descansar escondida en su túnel."
+                  },
+                  {
+                    "icono": "❄️",
+                    "texto": "Cuando cae nieve",
+                    "correcta": false,
+                    "pista": "Vive en selvas cálidas donde no nieva."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "arana-seda-oro",
+          "nombre": "Araña de seda de oro",
+          "cientifico": "Trichonephila clavipes",
+          "grupo": "aracnido",
+          "grupoNombre": "Arácnido",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "caribe",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Claros y senderos de selvas de México, Centroamérica, Caribe y Sudamérica",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Insectos voladores que quedan atrapados en su tela",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#FFF8E1",
+          "icono": "🕸️",
+          "texto": "La araña de seda de oro teje telarañas gigantes entre los árboles de la selva. Sus hilos son muy resistentes y brillan con un tono dorado espectacular cuando les da la luz del sol.",
+          "curiosidad": "Su seda dorada es tan fuerte y ligera que los científicos la estudian para inspirar nuevos materiales.",
+          "pistas": [
+            "Tejo telarañas gigantes entre los árboles.",
+            "Mis hilos brillan de color dorado al sol.",
+            "Atrapo insectos voladores en mi red."
+          ],
+          "refuerzoAlimento": "¡Exacto! Atrapa insectos voladores en su resistente telaraña dorada.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación pendiente de verificación directa."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la araña de seda de oro (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "World Spider Catalog; CONABIO; Smithsonian",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar tamaño corporal de hembras frente a machos."
+          }
+        },
+        {
+          "id": "arana-saltarina-verde",
+          "nombre": "Araña saltarina verde",
+          "cientifico": "Lyssomanes viridis",
+          "grupo": "aracnido",
+          "grupoNombre": "Arácnido",
+          "regiones": [
+            "mexico",
+            "centroamerica"
+          ],
+          "dondeViveTexto": "Hojas verdes de bosques húmedos de México y Centroamérica",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Insectos diminutos que caza saltando",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#E8F5E9",
+          "icono": "🕷️",
+          "texto": "Esta pequeña araña tiene un cuerpo verde casi translúcido que se confunde a la perfección con las hojas. No teje telarañas para cazar: acecha a sus presas con sus grandes ojos frontales y salta con precisión.",
+          "curiosidad": "Tiene una vista excelente entre las arañas y puede mover el interior de sus ojos para enfocar sin girar la cabeza.",
+          "pistas": [
+            "Soy pequeña y de color verde casi transparente.",
+            "No uso telarañas para atrapar comida: salto sobre ella.",
+            "Tengo unos ojos frontales grandes para calcular mis saltos."
+          ],
+          "refuerzoAlimento": "¡Muy bien! Caza insectos diminutos saltando con mucha precisión.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación pendiente de verificación."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la araña saltarina verde (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "World Spider Catalog; University of Florida IFAS",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar longitud en milímetros."
+          }
+        },
+        {
+          "id": "arana-cara-ogro",
+          "nombre": "Araña cara de ogro",
+          "cientifico": "Deinopis spp.",
+          "grupo": "aracnido",
+          "grupoNombre": "Arácnido",
+          "regiones": [
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Ramas bajas de selvas húmedas de Centroamérica y Sudamérica",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Insectos nocturnos que atrapa con su red",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#ECEFF1",
+          "icono": "🕸️",
+          "texto": "La araña cara de ogro es una cazadora nocturna con dos ojos enormes que le permiten ver en la oscuridad de la selva. Durante el día se estira sobre una ramita y parece un trozo de madera seca.",
+          "curiosidad": "Teje una pequeña red rectangular entre sus patas delanteras y la lanza como un pescador sobre los insectos que pasan por debajo.",
+          "pistas": [
+            "Tengo dos ojos enormes para ver de noche.",
+            "De día me camuflo como una ramita seca.",
+            "Lanzo una pequeña red con mis patas delanteras."
+          ],
+          "refuerzoAlimento": "¡Acertaste! Atrapa insectos nocturnos lanzando su red elástica.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación pendiente de verificación."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional de la araña cara de ogro (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "World Spider Catalog; Smithsonian Tropical Research Institute",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Elegir especie concreta neotropical y verificar tamaño."
+          }
+        },
+        {
+          "id": "escorpion-corteza",
+          "nombre": "Escorpión de corteza de Centroamérica",
+          "cientifico": "Centruroides margaritatus",
+          "grupo": "aracnido",
+          "grupoNombre": "Arácnido",
+          "regiones": [
+            "mexico",
+            "centroamerica",
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Cortezas de árboles y troncos en México, Centroamérica y norte de Sudamérica",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Insectos y otros pequeños artrópodos nocturnos",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#FFF3E0",
+          "icono": "🦂",
+          "texto": "Este escorpión nocturno pasa el día escondido bajo cortezas y troncos, y sale al anochecer para cazar insectos. Como todos los escorpiones, es un arácnido con ocho patas, dos pinzas y una cola articulada.",
+          "curiosidad": "Si se ilumina con luz ultravioleta en la oscuridad, su caparazón brilla con un llamativo color verde-azulado.",
+          "pistas": [
+            "Salgo de noche y me escondo bajo las cortezas de día.",
+            "Tengo ocho patas, dos pinzas y una cola articulada.",
+            "Brillo de color verde-azulado bajo la luz ultravioleta."
+          ],
+          "refuerzoAlimento": "¡Muy bien! Los escorpiones nocturnos cazan insectos y otros pequeños bichos.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación pendiente de verificación."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del escorpión de corteza (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Artículos aracnológicos revisados; CONABIO",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Verificar longitud media adulta en cm."
+          }
+        },
+        {
+          "id": "escorpion-negro-amazonico",
+          "nombre": "Escorpión negro amazónico",
+          "cientifico": "Brotheas amazonicus",
+          "grupo": "aracnido",
+          "grupoNombre": "Arácnido",
+          "regiones": [
+            "sudamerica"
+          ],
+          "dondeViveTexto": "Hojarasca y suelo húmedo de la selva amazónica (Sudamérica)",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Insectos del suelo selvático",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#E8EAF6",
+          "icono": "🦂",
+          "texto": "El escorpión negro amazónico tiene un cuerpo oscuro y pinzas muy robustas. Vive escondido entre la hojarasca húmeda y bajo troncos caídos en la selva amazónica, saliendo por la noche a explorar.",
+          "curiosidad": "Las madres llevan a sus crías recién nacidas sobre la espalda durante sus primeros días de vida para protegerlas.",
+          "pistas": [
+            "Tengo un cuerpo oscuro y pinzas muy fuertes.",
+            "Vivo entre la hojarasca de la Amazonia.",
+            "Las madres llevamos a las crías sobre la espalda."
+          ],
+          "refuerzoAlimento": "¡Correcto! Caza insectos en el suelo húmedo de la Amazonia.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación pendiente de verificación."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del escorpión negro amazónico (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "INPA (Brasil); artículos aracnológicos revisados",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar longitud exacta y estado UICN."
+          }
+        },
+        {
+          "id": "escorpion-caribe",
+          "nombre": "Escorpión de cola gruesa del Caribe",
+          "cientifico": "Rhopalurus junceus",
+          "grupo": "aracnido",
+          "grupoNombre": "Arácnido",
+          "regiones": [
+            "caribe"
+          ],
+          "dondeViveTexto": "Bosques tropicales y zonas húmedas del Caribe (Antillas)",
+          "dietaCategoria": "insectos",
+          "dietaTexto": "Insectos y pequeños arácnidos nocturnos",
+          "tamanoCm": null,
+          "tamanoTexto": "Dato no disponible (pendiente de verificación)",
+          "pesoTexto": "Dato no disponible (pendiente de verificación)",
+          "escalaComparador": "mano",
+          "colorFondo": "#FBE9E7",
+          "icono": "🦂",
+          "texto": "Este escorpión habita en los bosques tropicales del Caribe, escondido bajo cortezas y piedras durante el día. Al caer la noche sale a cazar insectos usando las vibraciones del suelo para localizarlos.",
+          "curiosidad": "Tiene unos pequeños peines sensoriales en la parte inferior del cuerpo que le ayudan a sentir las vibraciones del terreno.",
+          "pistas": [
+            "Vivo en los bosques tropicales del Caribe.",
+            "Salgo de noche y noto las vibraciones del suelo.",
+            "Tengo ocho patas y dos pinzas."
+          ],
+          "refuerzoAlimento": "¡Genial! Caza insectos por la noche guiándose por las vibraciones.",
+          "uicn": {
+            "categoria": "Dato no disponible",
+            "anio": "Pendiente de verificación",
+            "explicacion": "Estado de conservación pendiente de verificación."
+          },
+          "amenazas": "Dato no disponible (pendiente de verificación)",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ilustración provisional del escorpión del Caribe (fotografía verificada pendiente)",
+            "autor": "Dato no disponible",
+            "licencia": "Dato no disponible",
+            "enlaceOrigen": "Dato no disponible"
+          },
+          "fuentesAdultos": {
+            "organismoObjetivo": "Artículos aracnológicos revisados del Caribe",
+            "enlace": "Dato no disponible",
+            "anio": "Pendiente",
+            "dudasPendientes": "Confirmar longitud exacta y distribución insular detallada."
+          }
+        },
+        {
+          "id": "viuda-negra",
+          "nombre": "Viuda negra",
+          "cientifico": "Latrodectus mactans",
+          "grupo": "aracnidos",
+          "grupoNombre": "Araña",
+          "regiones": [
+            "mexico",
+            "centroamerica"
+          ],
+          "icono": "🕷️",
+          "colorFondo": "#FDE2E2",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Viuda negra con su marca roja en forma de reloj de arena",
+            "autor": "Nombre del Autor (Wikimedia)",
+            "licencia": "CC BY-SA 4.0"
+          },
+          "texto": "Es una araña pequeña, negra y muy brillante. Tiene una marca roja con forma de reloj de arena en el abdomen que avisa a otros animales de que no la molesten. Es tímida y prefiere esconderse en rincones oscuros y tranquilos.",
+          "dondeViveTexto": "Rincones oscuros, bajo piedras, troncos huecos y matorrales.",
+          "dietaTexto": "Insectos que caen en su telaraña, como moscas, mosquitos y escarabajos.",
+          "dietaCategoria": "insectos",
+          "refuerzoAlimento": "¡Exacto! La viuda negra atrapa insectos con su telaraña súper resistente.",
+          "tamanoTexto": "Hasta 3,8 cm con las patas extendidas (cuerpo de 1 cm).",
+          "tamanoCm": 4,
+          "pesoTexto": "Alrededor de 1 gramo.",
+          "escalaComparador": "mano",
+          "curiosidad": "Su seda es una de las fibras naturales más resistentes del planeta: a igual grosor, aguanta más tensión que el acero.",
+          "uicn": {
+            "categoria": "No evaluada (común)",
+            "anio": "2024",
+            "explicacion": "Es una araña muy extendida y no está en peligro. Si ves una, solo hay que observarla de lejos sin tocarla."
+          },
+          "pistas": [
+            "Soy negra brillante y tengo un reloj de arena rojo.",
+            "Tejo una telaraña desordenada pero súper fuerte.",
+            "Soy tímida y me escondo debajo de piedras y troncos."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "National Geographic / Museo de Historia Natural",
+            "enlace": "https://www.nationalgeographic.com/animals/invertebrates/facts/black-widow-spiders",
+            "anio": "2024",
+            "dudasPendientes": "Añadir fotografía con licencia libre."
+          },
+          "juegoHogar": {
+            "intro": "Ayuda a la viuda negra a encontrar un escondite tranquilo donde tejer su telaraña.",
+            "escena": "rincon-viuda",
+            "mensajeFinal": "¡Genial! En un tronco hueco y oscuro, la viuda negra está segura y lista para atrapar mosquitos.",
+            "pasos": [
+              {
+                "pregunta": "¿Dónde prefiere construir su hogar?",
+                "opciones": [
+                  {
+                    "icono": "🪵",
+                    "texto": "En un rincón oscuro bajo un tronco",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "☀️",
+                    "texto": "En mitad de un campo a pleno sol",
+                    "correcta": false,
+                    "pista": "Demasiada luz: la viuda negra es tímida y busca sombra."
+                  },
+                  {
+                    "icono": "🌊",
+                    "texto": "Debajo del agua de un río",
+                    "correcta": false,
+                    "pista": "No puede respirar bajo el agua."
+                  }
+                ]
+              },
+              {
+                "pregunta": "¿Cómo es la telaraña que teje?",
+                "opciones": [
+                  {
+                    "icono": "🕸️",
+                    "texto": "Desordenada pero súper resistente",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "🍃",
+                    "texto": "Un nido hecho solo con hojas",
+                    "correcta": false,
+                    "pista": "Usa seda muy fuerte, no hojas."
+                  },
+                  {
+                    "icono": "🧱",
+                    "texto": "Una torre de barro",
+                    "correcta": false,
+                    "pista": "Las arañas no construyen con barro."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "escarabajo-hercules",
+          "nombre": "Escarabajo hércules",
+          "cientifico": "Dynastes hercules",
+          "grupo": "insectos",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "mexico"
+          ],
+          "icono": "🪲",
+          "colorFondo": "#FEF3C7",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Escarabajo hércules macho con sus dos grandes cuernos",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Es uno de los escarabajos más grandes y fuertes del mundo. Los machos tienen dos enormes cuernos que usan como pinzas para empujar a otros machos, aunque para las personas son totalmente inofensivos.",
+          "dondeViveTexto": "Selvas húmedas, entre la hojarasca y troncos caídos.",
+          "dietaTexto": "Fruta muy madura y savia dulce de los árboles.",
+          "dietaCategoria": "frutas",
+          "refuerzoAlimento": "¡Muy bien! Aunque parece un guerrero con armadura, le encanta comer fruta dulce.",
+          "tamanoTexto": "Hasta 17 cm de largo (incluyendo el cuerno).",
+          "tamanoCm": 17,
+          "pesoTexto": "Entre 80 y 100 gramos.",
+          "escalaComparador": "mano",
+          "curiosidad": "Puede levantar objetos muchísimo más pesados que su propio cuerpo, ¡como si un niño levantara un coche!",
+          "uicn": {
+            "categoria": "Preocupación menor",
+            "anio": "2024",
+            "explicacion": "Necesita selvas con árboles viejos y troncos caídos donde crecen sus larvas."
+          },
+          "pistas": [
+            "Llevo una armadura brillante y dos cuernos enormes.",
+            "Soy uno de los insectos más fuertes del planeta.",
+            "Me encanta comer fruta madura en la selva."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "Smithsonian Institution",
+            "enlace": "https://www.si.edu/",
+            "anio": "2024",
+            "dudasPendientes": "Añadir fotografía con licencia libre."
+          }
+        },
+        {
+          "id": "mantis-orquidea",
+          "nombre": "Mantis orquídea",
+          "cientifico": "Hymenopus coronatus",
+          "grupo": "insectos",
+          "grupoNombre": "Insecto",
+          "regiones": [
+            "centroamerica"
+          ],
+          "icono": "🌸",
+          "colorFondo": "#FCE7F3",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Mantis orquídea blanca y rosa camuflada como una flor",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Es una maestra del disfraz: sus patas tienen forma y color de pétalos blancos y rosas, igual que una flor de orquídea. Se queda quietecita esperando a que se acerquen insectos despistados.",
+          "dondeViveTexto": "Bosques tropicales húmedos, posada sobre flores y arbustos.",
+          "dietaTexto": "Moscas, mariposas y otros insectos que buscan néctar.",
+          "dietaCategoria": "insectos",
+          "refuerzoAlimento": "¡Correcto! Se disfraza de flor para atrapar insectos que vienen buscando néctar.",
+          "tamanoTexto": "Entre 3 y 6 cm (las hembras son el doble de grandes).",
+          "tamanoCm": 6,
+          "pesoTexto": "Menos de 2 gramos.",
+          "escalaComparador": "mano",
+          "curiosidad": "Puede girar la cabeza casi por completo para mirar por encima de su hombro, ¡el único insecto capaz de hacerlo!",
+          "uicn": {
+            "categoria": "No evaluada",
+            "anio": "2024",
+            "explicacion": "Proteger los bosques tropicales ayuda a conservar a estas maestras del camuflaje."
+          },
+          "pistas": [
+            "Mis patas parecen pétalos blancos y rosas.",
+            "Me quedo muy quieta fingiendo ser una flor.",
+            "Puedo girar la cabeza para mirar hacia atrás."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "National Geographic Kids",
+            "enlace": "https://kids.nationalgeographic.com/",
+            "anio": "2024",
+            "dudasPendientes": "Añadir fotografía con licencia libre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dinosaurios",
+      "nombre": "Dinosaurios y mundo prehistórico",
+      "introExplorar": "Viaja millones de años atrás para descubrir gigantes con escamas, cuernos y plumas que caminaron por la Tierra.",
+      "introCuidar": "Aunque los dinosaurios se extinguieron hace millones de años, proteger los yacimientos de fósiles y a sus parientes vivos (las aves) nos ayuda a conocer la historia de nuestro planeta.",
+      "regiones": [
+        {
+          "id": "norteamerica",
+          "nombre": "Norteamérica",
+          "descripcion": "Hace 66 millones de años era una tierra de bosques húmedos y llanuras donde vivían el T-Rex y el Triceratops."
+        },
+        {
+          "id": "sudamerica",
+          "nombre": "Sudamérica",
+          "descripcion": "Aquí caminaron algunos de los dinosaurios más gigantescos que han existido jamás, como el Argentinosaurus."
+        }
+      ],
+      "grupos": [
+        {
+          "id": "todos",
+          "nombre": "Todos",
+          "icono": "🦕"
+        },
+        {
+          "id": "carnivoros",
+          "nombre": "Carnívoros",
+          "icono": "🦖"
+        },
+        {
+          "id": "herbivoros",
+          "nombre": "Herbívoros",
+          "icono": "🌿"
+        }
+      ],
+      "alimentosOpciones": [
+        {
+          "id": "carne",
+          "etiqueta": "Carne y otros animales",
+          "icono": "🍖"
+        },
+        {
+          "id": "plantas",
+          "etiqueta": "Hojas, helechos y ramas",
+          "icono": "🌿"
+        },
+        {
+          "id": "peces",
+          "etiqueta": "Peces de ríos antiguos",
+          "icono": "🐟"
+        }
+      ],
+      "accionesCuidar": [
+        {
+          "icono": "🦴",
+          "titulo": "Respetar los fósiles",
+          "texto": "Si alguna vez encuentras un fósil en una excursión, hazle una foto y avisa a un museo: cada hueso cuenta una historia."
+        },
+        {
+          "icono": "🐦",
+          "titulo": "Cuidar a las aves",
+          "texto": "¿Sabías que los pájaros son dinosaurios vivos? Cuidar los árboles y parques protege a los últimos descendientes de los dinosaurios."
+        },
+        {
+          "icono": "🌍",
+          "titulo": "Proteger la naturaleza",
+          "texto": "Aprender por qué desaparecieron especies antiguas nos enseña lo importante que es cuidar el clima y los bosques hoy."
+        }
+      ],
+      "animales": [
+        {
+          "id": "t-rex",
+          "nombre": "Tyrannosaurus rex",
+          "cientifico": "Tyrannosaurus rex",
+          "grupo": "carnivoros",
+          "grupoNombre": "Carnívoro",
+          "regiones": [
+            "norteamerica"
+          ],
+          "icono": "🦖",
+          "colorFondo": "#FDE68A",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Tyrannosaurus rex",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Fue uno de los cazadores terrestres más grandes de la historia. Tenía una cabeza enorme con dientes del tamaño de plátanos, patas traseras súper fuertes y unos brazos pequeñitos con solo dos dedos.",
+          "dondeViveTexto": "Bosques y valles fluviales de la antigua Norteamérica (Cretácico).",
+          "dietaTexto": "Carne de otros dinosaurios grandes.",
+          "dietaCategoria": "carne",
+          "refuerzoAlimento": "¡Exacto! El T-Rex tenía una de las mordidas más fuertes que han existido.",
+          "tamanoTexto": "Hasta 12 metros de largo y 4 metros de alto.",
+          "tamanoCm": 400,
+          "pesoTexto": "Hasta 8 toneladas (como un autobús escolar).",
+          "escalaComparador": "cuerpo",
+          "curiosidad": "Tenía un olfato increíble: podía oler comida a kilómetros de distancia.",
+          "uicn": {
+            "categoria": "Extinto (hace 66 millones de años)",
+            "anio": "Cretácico",
+            "explicacion": "Desapareció al final del Cretácico tras el impacto de un gran asteroide."
+          },
+          "pistas": [
+            "Tengo dientes enormes y una mordida súper poderosa.",
+            "Mis brazos son muy cortitos y solo tienen dos dedos.",
+            "Mi nombre significa rey de los lagartos tiranos."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "American Museum of Natural History",
+            "enlace": "https://www.amnh.org/",
+            "anio": "2024",
+            "dudasPendientes": "Añadir ilustración o fotografía de fósil con licencia libre."
+          },
+          "juegoHogar": {
+            "intro": "Prepara el territorio perfecto para que el T-Rex viva en el Cretácico.",
+            "escena": "territorio-trex",
+            "mensajeFinal": "¡Genial! Entre bosques cálidos y ríos llenos de vida, el T-Rex es el rey del valle.",
+            "pasos": [
+              {
+                "pregunta": "¿Qué clima había en la época del T-Rex?",
+                "opciones": [
+                  {
+                    "icono": "🌴",
+                    "texto": "Bosques cálidos y húmedos",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "🧊",
+                    "texto": "Un planeta todo de hielo",
+                    "correcta": false,
+                    "pista": "En el Cretácico hacía mucho más calor que hoy."
+                  },
+                  {
+                    "icono": "🏙️",
+                    "texto": "Ciudades con edificios",
+                    "correcta": false,
+                    "pista": "Los humanos aparecimos millones de años después."
+                  }
+                ]
+              },
+              {
+                "pregunta": "¿Qué necesita cerca para cazar y beber?",
+                "opciones": [
+                  {
+                    "icono": "🏞️",
+                    "texto": "Ríos y valles con muchos dinosaurios",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "🌌",
+                    "texto": "La superficie de la Luna",
+                    "correcta": false,
+                    "pista": "En la Luna no hay aire ni agua."
+                  },
+                  {
+                    "icono": "🌋",
+                    "texto": "Dentro de un volcán en erupción",
+                    "correcta": false,
+                    "pista": "¡Demasiado calor incluso para un T-Rex!"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "triceratops",
+          "nombre": "Triceratops",
+          "cientifico": "Triceratops horridus",
+          "grupo": "herbivoros",
+          "grupoNombre": "Herbívoro",
+          "regiones": [
+            "norteamerica"
+          ],
+          "icono": "🦕",
+          "colorFondo": "#FED7AA",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Triceratops con tres cuernos",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Era un dinosaurio herbívoro muy fuerte, famoso por tener tres cuernos en la cara y un gran escudo de hueso alrededor del cuello para defenderse de depredadores como el T-Rex.",
+          "dondeViveTexto": "Llanuras y bosques bajos de Norteamérica (Cretácico).",
+          "dietaTexto": "Helechos, palmeras bajas y plantas duras.",
+          "dietaCategoria": "plantas",
+          "refuerzoAlimento": "¡Muy bien! Usaba su pico fuerte para cortar plantas y ramas bajas.",
+          "tamanoTexto": "Hasta 9 metros de largo y 3 metros de alto.",
+          "tamanoCm": 300,
+          "pesoTexto": "Entre 6 y 10 toneladas.",
+          "escalaComparador": "cuerpo",
+          "curiosidad": "Tenía cientos de dientes ordenados en filas; cuando se le gastaba uno, le salía otro nuevo detrás.",
+          "uicn": {
+            "categoria": "Extinto (hace 66 millones de años)",
+            "anio": "Cretácico",
+            "explicacion": "Fue uno de los últimos dinosaurios no avianos en caminar sobre la Tierra."
+          },
+          "pistas": [
+            "Tengo tres cuernos en la cara.",
+            "Llevo un gran escudo de hueso detrás de la cabeza.",
+            "Solo como plantas, pero puedo defenderme del T-Rex."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "Smithsonian National Museum of Natural History",
+            "enlace": "https://naturalhistory.si.edu/",
+            "anio": "2024",
+            "dudasPendientes": "Añadir ilustración o fotografía con licencia libre."
+          },
+          "juegoHogar": {
+            "intro": "Ayuda al Triceratops a elegir el mejor lugar para comer y estar a salvo.",
+            "escena": "pradera-triceratops",
+            "mensajeFinal": "¡Estupendo! En una llanura llena de helechos y junto a su manada, el Triceratops está seguro.",
+            "pasos": [
+              {
+                "pregunta": "¿Qué comida necesita tener cerca?",
+                "opciones": [
+                  {
+                    "icono": "🌿",
+                    "texto": "Muchos helechos y plantas bajas",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "🐟",
+                    "texto": "Peces del fondo del mar",
+                    "correcta": false,
+                    "pista": "El Triceratops era herbívoro y vivía en tierra."
+                  },
+                  {
+                    "icono": "🍬",
+                    "texto": "Caramelos y galletas",
+                    "correcta": false,
+                    "pista": "¡Comía plantas prehistóricas!"
+                  }
+                ]
+              },
+              {
+                "pregunta": "¿Cómo está más protegido frente a un T-Rex?",
+                "opciones": [
+                  {
+                    "icono": "🛡️",
+                    "texto": "En grupo con otros Triceratops",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "🌳",
+                    "texto": "Subiéndose a la rama de un árbol",
+                    "correcta": false,
+                    "pista": "Pesaba varias toneladas, no podía trepar."
+                  },
+                  {
+                    "icono": "🕳️",
+                    "texto": "Escondiéndose en un agujero pequeño",
+                    "correcta": false,
+                    "pista": "Era demasiado grande para caber en una madriguera."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "argentinosaurus",
+          "nombre": "Argentinosaurus",
+          "cientifico": "Argentinosaurus huinculensis",
+          "grupo": "herbivoros",
+          "grupoNombre": "Herbívoro",
+          "regiones": [
+            "sudamerica"
+          ],
+          "icono": "🦕",
+          "colorFondo": "#D9F99D",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Argentinosaurus de cuello largo",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Fue uno de los animales terrestres más gigantescos que han existido jamás. Tenía un cuello larguísimo para alcanzar las hojas de lo más alto de los árboles y unas patas como columnas.",
+          "dondeViveTexto": "Bosques abiertos y llanuras de la antigua Sudamérica (Argentina).",
+          "dietaTexto": "Hojas de coníferas y copas de árboles altos.",
+          "dietaCategoria": "plantas",
+          "refuerzoAlimento": "¡Correcto! Comía toneladas de hojas cada semana para mantener su enorme cuerpo.",
+          "tamanoTexto": "Hasta 35 metros de largo (como tres autobuses en fila).",
+          "tamanoCm": 700,
+          "pesoTexto": "Más de 70 toneladas.",
+          "escalaComparador": "cuerpo",
+          "curiosidad": "Una sola de sus vértebras de la espalda medía más de un metro y medio de alto, ¡casi como un adulto!",
+          "uicn": {
+            "categoria": "Extinto (hace 95 millones de años)",
+            "anio": "Cretácico",
+            "explicacion": "Sus fósiles gigantescos se descubrieron en la Patagonia argentina."
+          },
+          "pistas": [
+            "Soy uno de los animales más grandes que han caminado por la Tierra.",
+            "Tengo un cuello larguísimo para comer hojas altas.",
+            "Mis fósiles se encontraron en Sudamérica."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "Natural History Museum (London)",
+            "enlace": "https://www.nhm.ac.uk/",
+            "anio": "2024",
+            "dudasPendientes": "Añadir ilustración con licencia libre."
+          }
+        },
+        {
+          "id": "carnotaurus",
+          "nombre": "Carnotaurus",
+          "cientifico": "Carnotaurus sastrei",
+          "grupo": "carnivoros",
+          "grupoNombre": "Carnívoro",
+          "regiones": [
+            "sudamerica"
+          ],
+          "icono": "🦖",
+          "colorFondo": "#FECACA",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Carnotaurus con dos cuernos sobre los ojos",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Era un dinosaurio carnívoro muy veloz de Sudamérica. Se le reconoce al instante porque tenía dos cuernos gruesos encima de los ojos, parecidos a los de un toro.",
+          "dondeViveTexto": "Llanuras y bosques costeros de la antigua Sudamérica.",
+          "dietaTexto": "Carne de dinosaurios pequeños y medianos.",
+          "dietaCategoria": "carne",
+          "refuerzoAlimento": "¡Muy bien! Era un corredor rapidísimo que cazaba a sus presas en carrera.",
+          "tamanoTexto": "Alrededor de 8 metros de largo y 3 metros de alto.",
+          "tamanoCm": 300,
+          "pesoTexto": "Cerca de 1,5 toneladas.",
+          "escalaComparador": "cuerpo",
+          "curiosidad": "Sus brazos eran todavía más pequeños que los del T-Rex, pero sus piernas eran tan fuertes que fue uno de los dinosaurios grandes más rápidos.",
+          "uicn": {
+            "categoria": "Extinto (hace 70 millones de años)",
+            "anio": "Cretácico",
+            "explicacion": "Solo se ha encontrado un esqueleto casi completo, pero conservaba hasta la huella de su piel con escamas."
+          },
+          "pistas": [
+            "Tengo dos cuernos encima de los ojos como un toro.",
+            "Fui un dinosaurio carnívoro súper veloz.",
+            "Viví en Sudamérica hace 70 millones de años."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "Natural History Museum (London)",
+            "enlace": "https://www.nhm.ac.uk/",
+            "anio": "2024",
+            "dudasPendientes": "Añadir ilustración con licencia libre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "oceanos",
+      "nombre": "Océanos y abismo marino",
+      "introExplorar": "Sumérgete desde los arrecifes soleados hasta el abismo más oscuro para descubrir ballenas gigantes, pulpos listísimos y peces que brillan en la oscuridad.",
+      "introCuidar": "Los océanos producen gran parte del oxígeno que respiramos y son el hogar de millones de criaturas. Cada pequeño gesto en tierra ayuda a mantener el mar limpio y lleno de vida.",
+      "regiones": [
+        {
+          "id": "oceania",
+          "nombre": "Oceanía y Pacífico",
+          "descripcion": "Aguas cálidas con arrecifes de coral llenos de color y las fosas marinas más profundas de todo el planeta."
+        },
+        {
+          "id": "antartida",
+          "nombre": "Océano Antártico",
+          "descripcion": "Aguas heladas muy ricas en krill donde viajan las ballenas más grandes de la Tierra."
+        },
+        {
+          "id": "norteamerica",
+          "nombre": "Costas del Pacífico Norte",
+          "descripcion": "Bosques de algas gigantes y aguas frías donde se esconden pulpos y nutrias marinas."
+        }
+      ],
+      "grupos": [
+        {
+          "id": "todos",
+          "nombre": "Todos",
+          "icono": "🌊"
+        },
+        {
+          "id": "mamiferos",
+          "nombre": "Mamíferos marinos",
+          "icono": "🐋"
+        },
+        {
+          "id": "peces",
+          "nombre": "Tiburones y peces",
+          "icono": "🦈"
+        },
+        {
+          "id": "invertebrados",
+          "nombre": "Pulpos y abisales",
+          "icono": "🐙"
+        }
+      ],
+      "alimentosOpciones": [
+        {
+          "id": "krill",
+          "etiqueta": "Krill y plancton diminuto",
+          "icono": "🦐"
+        },
+        {
+          "id": "peces",
+          "etiqueta": "Peces y calamares",
+          "icono": "🐟"
+        },
+        {
+          "id": "cangrejos",
+          "etiqueta": "Cangrejos y almejas",
+          "icono": "🦀"
+        }
+      ],
+      "accionesCuidar": [
+        {
+          "icono": "♻️",
+          "titulo": "Cero plásticos al mar",
+          "texto": "Recoger siempre nuestra basura en la playa y usar botellas reutilizables evita que los plásticos lleguen a tortugas y peces."
+        },
+        {
+          "icono": "🐚",
+          "titulo": "Observar sin molestar",
+          "texto": "Si vemos estrellas de mar, cangrejos o peces en la orilla, los miramos con cuidado y los dejamos siempre en el agua."
+        },
+        {
+          "icono": "💧",
+          "titulo": "Cuidar el agua en casa",
+          "texto": "Cerrar el grifo al lavarse los dientes y no tirar aceite ni pinturas por el desagüe protege ríos y océanos."
+        }
+      ],
+      "animales": [
+        {
+          "id": "ballena-azul",
+          "nombre": "Ballena azul",
+          "cientifico": "Balaenoptera musculus",
+          "grupo": "mamiferos",
+          "grupoNombre": "Mamífero marino",
+          "regiones": [
+            "antartida",
+            "oceania"
+          ],
+          "icono": "🐋",
+          "colorFondo": "#BAE6FD",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Ballena azul nadando en el océano",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Es el animal más grande que ha existido jamás en la Tierra, ¡incluso más grande que los dinosaurios! Aunque vive en el agua, es un mamífero y sube a la superficie a respirar aire.",
+          "dondeViveTexto": "Todos los océanos del mundo, especialmente en aguas frías ricas en alimento.",
+          "dietaTexto": "Toneladas de krill (unos camarones diminutos).",
+          "dietaCategoria": "krill",
+          "refuerzoAlimento": "¡Exacto! Aunque es gigantesca, come millones de krill diminutos filtrando el agua con sus barbas.",
+          "tamanoTexto": "Hasta 30 metros de largo.",
+          "tamanoCm": 3000,
+          "pesoTexto": "Hasta 150 toneladas.",
+          "escalaComparador": "cuerpo",
+          "curiosidad": "Su corazón es tan grande como un coche pequeño y su canto puede escucharse bajo el agua a cientos de kilómetros.",
+          "uicn": {
+            "categoria": "En peligro",
+            "anio": "2024",
+            "explicacion": "Tras prohibirse su caza, su población se está recuperando poco a poco, pero debemos proteger sus rutas marinas."
+          },
+          "pistas": [
+            "Soy el animal más grande que ha vivido nunca en la Tierra.",
+            "Respiro aire por un espiráculo en lo alto de mi cabeza.",
+            "Aunque soy enorme, como millones de camarones diminutos llamados krill."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "WWF / IUCN Red List",
+            "enlace": "https://www.worldwildlife.org/species/blue-whale",
+            "anio": "2024",
+            "dudasPendientes": "Añadir fotografía con licencia libre."
+          }
+        },
+        {
+          "id": "pulpo-gigante",
+          "nombre": "Pulpo gigante del Pacífico",
+          "cientifico": "Enteroctopus dofleini",
+          "grupo": "invertebrados",
+          "grupoNombre": "Invertebrado",
+          "regiones": [
+            "norteamerica"
+          ],
+          "icono": "🐙",
+          "colorFondo": "#FBCFE8",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Pulpo gigante del Pacífico entre rocas",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Es uno de los animales más inteligentes del océano. Tiene ocho brazos llenos de ventosas, tres corazones y puede cambiar de color y textura en un segundo para volverse casi invisible.",
+          "dondeViveTexto": "Cuevas rocosas y fondos fríos del océano Pacífico Norte.",
+          "dietaTexto": "Cangrejos, almejas, gambas y peces pequeños.",
+          "dietaCategoria": "cangrejos",
+          "refuerzoAlimento": "¡Muy bien! Usa sus fuertes brazos y su pico escondido para abrir conchas y cazar cangrejos.",
+          "tamanoTexto": "Hasta 4 metros de envergadura con los brazos extendidos.",
+          "tamanoCm": 400,
+          "pesoTexto": "Entre 15 y 50 kilos.",
+          "escalaComparador": "cuerpo",
+          "curiosidad": "Tiene sangre de color azul y puede colarse por huecos tan pequeños como una moneda porque no tiene huesos.",
+          "uicn": {
+            "categoria": "Preocupación menor",
+            "anio": "2024",
+            "explicacion": "Mantener limpias las costas rocosas ayuda a que encuentre refugios seguros."
+          },
+          "pistas": [
+            "Tengo ocho brazos con ventosas y tres corazones.",
+            "Puedo cambiar de color en un segundo para camuflarme.",
+            "No tengo huesos y me cuelo por grietas diminutas."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "Monterey Bay Aquarium",
+            "enlace": "https://www.montereybayaquarium.org/",
+            "anio": "2024",
+            "dudasPendientes": "Añadir fotografía con licencia libre."
+          },
+          "juegoHogar": {
+            "intro": "Ayuda al pulpo gigante a elegir una guarida perfecta en el fondo del mar.",
+            "escena": "cueva-pulpo",
+            "mensajeFinal": "¡Genial! En una cueva entre rocas frías, el pulpo gigante puede descansar y camuflarse sin que nadie lo vea.",
+            "pasos": [
+              {
+                "pregunta": "¿Dónde prefiere esconderse durante el día?",
+                "opciones": [
+                  {
+                    "icono": "🪨",
+                    "texto": "En una cueva estrecha entre rocas",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "🏖️",
+                    "texto": "Encima de la arena seca de la playa",
+                    "correcta": false,
+                    "pista": "Necesita respirar bajo el agua."
+                  },
+                  {
+                    "icono": "☁️",
+                    "texto": "Flotando en la superficie al sol",
+                    "correcta": false,
+                    "pista": "Le gusta el fondo marino donde puede camuflarse."
+                  }
+                ]
+              },
+              {
+                "pregunta": "¿Qué hace si se acerca un depredador?",
+                "opciones": [
+                  {
+                    "icono": "🎨",
+                    "texto": "Cambia de color y suelta una nube de tinta",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "🌳",
+                    "texto": "Se sube a un árbol",
+                    "correcta": false,
+                    "pista": "Vive en el mar, no hay árboles allí."
+                  },
+                  {
+                    "icono": "🗣️",
+                    "texto": "Ruge muy fuerte como un león",
+                    "correcta": false,
+                    "pista": "Los pulpos son silenciosos y maestros del disfraz."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "tiburon-ballena",
+          "nombre": "Tiburón ballena",
+          "cientifico": "Rhincodon typus",
+          "grupo": "peces",
+          "grupoNombre": "Pez",
+          "regiones": [
+            "oceania"
+          ],
+          "icono": "🦈",
+          "colorFondo": "#A5F3FC",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Tiburón ballena con lunares blancos",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Es el pez más grande del planeta, pero es súper tranquilo y amigable. Tiene la espalda oscura cubierta de lunares y rayas blancas que son únicas en cada tiburón, como nuestras huellas dactilares.",
+          "dondeViveTexto": "Mares tropicales y cálidos, cerca de arrecifes y aguas abiertas.",
+          "dietaTexto": "Plancton, krill y huevas diminutas que filtra nadando con la boca abierta.",
+          "dietaCategoria": "krill",
+          "refuerzoAlimento": "¡Correcto! Es un gigante gentil que se alimenta filtrando plancton y krill.",
+          "tamanoTexto": "Hasta 12 metros de largo (a veces más).",
+          "tamanoCm": 1200,
+          "pesoTexto": "Hasta 20 toneladas.",
+          "escalaComparador": "cuerpo",
+          "curiosidad": "Aunque tiene miles de dientes diminutos, no los usa para morder: solo filtra el agua como un colador gigante.",
+          "uicn": {
+            "categoria": "En peligro",
+            "anio": "2024",
+            "explicacion": "Necesita mares sin plásticos y zonas marinas protegidas para nadar sin peligro de barcos o redes."
+          },
+          "pistas": [
+            "Soy el pez más grande del mundo entero.",
+            "Tengo lunares blancos únicos en toda mi espalda.",
+            "Soy súper tranquilo y solo filtro plancton con mi boca enorme."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "IUCN Red List / National Geographic",
+            "enlace": "https://www.iucnredlist.org/",
+            "anio": "2024",
+            "dudasPendientes": "Añadir fotografía con licencia libre."
+          }
+        },
+        {
+          "id": "pez-linterna",
+          "nombre": "Pez linterna abisal",
+          "cientifico": "Melanocetus johnsonii",
+          "grupo": "peces",
+          "grupoNombre": "Pez abisal",
+          "regiones": [
+            "oceania",
+            "antartida"
+          ],
+          "icono": "🐟",
+          "colorFondo": "#C7D2FE",
+          "imagen": {
+            "rutaLocal": "",
+            "alt": "Pez linterna abisal con su antena luminosa",
+            "autor": "Pendiente",
+            "licencia": "Pendiente"
+          },
+          "texto": "Vive en el abismo marino, tan profundo que nunca llega la luz del sol. Las hembras tienen una antena brillante delante de la cabeza que usan como una linterna mágica para atraer presas en la oscuridad.",
+          "dondeViveTexto": "Aguas abisales muy profundas, a más de 1.000 metros bajo la superficie.",
+          "dietaTexto": "Peces pequeños y crustáceos que se acercan a su luz.",
+          "dietaCategoria": "peces",
+          "refuerzoAlimento": "¡Exacto! Enciende su linterna natural para atraer peces curiosos en la oscuridad total.",
+          "tamanoTexto": "Alrededor de 18 cm (las hembras).",
+          "tamanoCm": 18,
+          "pesoTexto": "Unos pocos gramos.",
+          "escalaComparador": "mano",
+          "curiosidad": "Su luz no funciona con pilas: la producen millones de bacterias luminosas que viven dentro de su antena.",
+          "uicn": {
+            "categoria": "Preocupación menor",
+            "anio": "2024",
+            "explicacion": "Vive tan profundo que casi nunca se ve; los científicos lo estudian con robots submarinos."
+          },
+          "pistas": [
+            "Vivo en la oscuridad total del fondo del océano.",
+            "Llevo una linterna brillante delante de mi cara.",
+            "Solo los robots submarinos bajan tan hondo como mi casa."
+          ],
+          "fuentesAdultos": {
+            "organismoObjetivo": "Monterey Bay Aquarium Research Institute (MBARI)",
+            "enlace": "https://www.mbari.org/",
+            "anio": "2024",
+            "dudasPendientes": "Añadir fotografía con licencia libre."
+          },
+          "juegoHogar": {
+            "intro": "Prepara el rincón abisal perfecto para el pez linterna.",
+            "escena": "abismo-linterna",
+            "mensajeFinal": "¡Fantástico! En la oscuridad fría del abismo, la linterna del pez brilla como una estrella submarina.",
+            "pasos": [
+              {
+                "pregunta": "¿A qué profundidad vive el pez linterna?",
+                "opciones": [
+                  {
+                    "icono": "🌌",
+                    "texto": "Muy profundo, donde no llega la luz del sol",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "☀️",
+                    "texto": "En un charco soleado de la orilla",
+                    "correcta": false,
+                    "pista": "Necesita la oscuridad total de las profundidades."
+                  },
+                  {
+                    "icono": "🦆",
+                    "texto": "En un estanque de patos del parque",
+                    "correcta": false,
+                    "pista": "Solo vive en el fondo del océano."
+                  }
+                ]
+              },
+              {
+                "pregunta": "¿Para qué usa su antena brillante?",
+                "opciones": [
+                  {
+                    "icono": "💡",
+                    "texto": "Para atraer peces curiosos en la oscuridad",
+                    "correcta": true,
+                    "pista": ""
+                  },
+                  {
+                    "icono": "📖",
+                    "texto": "Para leer cuentos antes de dormir",
+                    "correcta": false,
+                    "pista": "¡Qué buena idea, pero la usa para cazar comida!"
+                  },
+                  {
+                    "icono": "✈️",
+                    "texto": "Para volar fuera del agua",
+                    "correcta": false,
+                    "pista": "Nunca sube a la superficie."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
