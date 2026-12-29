@@ -60,6 +60,37 @@
     <div id="anuncios-accesibles" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
     <!-- VISTA 1: EXPLORAR (MAPA) -->
+    
+    <section id="vista-inicio" class="vista vista-activa" aria-labelledby="titulo-bienvenida">
+      <div class="hero-bienvenida">
+        <div class="bienvenida-texto">
+          <div class="bienvenida-marca">
+            <span class="bienvenida-badge">🧭 Atlas interactivo</span>
+          </div>
+          <h1 id="titulo-bienvenida">¡Hola! Bienvenido a La brújula de Liam</h1>
+          <p class="bienvenida-desc">
+            Un lugar para explorar mundos increíbles, descubrir animales reales y prehistóricos, jugar con pistas y aprender a cuidar nuestro planeta.
+          </p>
+          <p class="bienvenida-llamada">Elige un mundo abajo o en la barra superior para empezar la aventura.</p>
+        </div>
+        <div class="bienvenida-ilustracion">
+          <img
+            src="img/liam-bienvenida.png"
+            alt="Caricatura de Liam explorador dando la bienvenida"
+            class="img-liam-hero"
+            onerror="this.style.display='none'; this.nextElementSibling.hidden=false;"
+          >
+          <div class="placeholder-liam" hidden>
+            <span class="placeholder-emoji" aria-hidden="true">🧒🧭</span>
+            <span class="placeholder-texto">Guarda la caricatura en<br><code>img/liam-bienvenida.png</code></span>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="titulo-eligemundo">¿Qué mundo quieres explorar hoy?</h2>
+      <div id="grid-mundos-inicio" class="grid-mundos-inicio"></div>
+    </section>
+
     <section id="vista-explorar" class="vista" aria-labelledby="titulo-explorar">
       <div class="hero-selva">
         <div class="hero-texto">

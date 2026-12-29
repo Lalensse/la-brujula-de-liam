@@ -3,7 +3,7 @@
 
   const estado = {
     mundoIndex: 0,
-    vista: "explorar",
+    vista: "inicio",
     regionActivaMapa: "sudamerica",
     filtroGrupo: "todos",
     filtroRegion: "todas",
@@ -264,6 +264,48 @@
         anunciar("Dato curioso de " + elegido.nombre + ": " + curiosidad);
       });
     }
+  }
+
+  /* VISTA 0: BIENVENIDA NEUTRA */
+  function renderizarInicio() {
+    document.body.classList.remove("tema-nocturno", "tema-prehistorico", "tema-oceano");
+    document.querySelectorAll(".btn-mundo").forEach(function (b) {
+      b.classList.remove("activo");
+      b.setAttribute("aria-pressed", "false");
+    });
+
+    const grid = document.getElementById("grid-mundos-inicio");
+    if (!grid) return;
+    grid.innerHTML = "";
+
+    const iconosMundo = { "insectos-y-aracnidos": "🕷️", "dinosaurios": "🦕", "oceanos": "🌊" };
+
+    datos.mundos.forEach(function (m) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tarjeta-mundo-inicio";
+      const icono = iconosMundo[m.id] || "🌴";
+      const intro = typeof m.introExplorar === "string"
+        ? m.introExplorar
+        : (m.introExplorar["8-10"] || m.introExplorar["6-7"] || "");
+
+      btn.innerHTML =
+        '<span class="tarjeta-mundo-icono" aria-hidden="true">' + icono + "</span>" +
+        "<h3>" + m.nombre + "</h3>" +
+        "<p>" + intro + "</p>";
+
+      btn.addEventListener("click", function () {
+        estado.mundoId = m.id;
+        estado.regionActivaMapa = m.regiones[0] ? m.regiones[0].id : "";
+        estado.filtroGrupo = "todos";
+        estado.filtroRegion = "todas";
+        if (typeof aplicarZoomMapa === "function") aplicarZoomMapa(null);
+        renderizarSelectorMundos();
+        cambiarVista("explorar");
+      });
+
+      grid.appendChild(btn);
+    });
   }
 
   /* VISTA 1: MAPA MUNDIAL */
@@ -1193,7 +1235,11 @@
           const tDato = document.getElementById("tarjeta-dato-curioso");
           if (tDato) tDato.hidden = true;
           renderizarSelectorMundos();
-          renderizarVistaActual();
+          if (estado.vista === "inicio") {
+            cambiarVista("explorar");
+          } else {
+            renderizarVistaActual();
+          }
         });
 
         contMundos.appendChild(btn);
@@ -1256,7 +1302,7 @@
       enlaceHome.addEventListener("click", function (e) {
         e.preventDefault();
         if (typeof aplicarZoomMapa === "function") aplicarZoomMapa(null);
-        cambiarVista("explorar");
+        cambiarVista("inicio");
       });
     }
 
@@ -1274,7 +1320,7 @@
       });
     }
 
-    renderizarMapa();
+    cambiarVista("inicio");
   }
 
   async function arrancarAplicacion() {
