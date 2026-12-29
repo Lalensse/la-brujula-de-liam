@@ -2109,3 +2109,96 @@ html {
     padding: 24px 20px;
   }
 }
+
+/* Portada corregida: hero centrado, sin marco azul y selector centrado */
+.hero-centrado {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto 28px;
+  border-radius: var(--radio-xl);
+  overflow: hidden;
+  box-shadow: var(--sombra-md);
+  background: transparent;
+  border: 0;
+  line-height: 0;
+}
+
+.hero-centrado-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+}
+
+.bienvenida-exploradores {
+  max-width: 920px;
+  margin: 0 auto 36px;
+  padding: 30px 34px;
+  background: #FFFFFF;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-xl);
+  box-shadow: var(--sombra-sm);
+  text-align: center;
+}
+
+.seccion-mundos-inicio {
+  max-width: 1040px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.seccion-mundos-inicio .titulo-eligemundo {
+  text-align: center;
+  margin: 0 auto 10px;
+  font-size: 1.5rem;
+  color: #0F172A;
+}
+
+.seccion-mundos-inicio .subtitulo-eligemundo {
+  text-align: center;
+  margin: 0 auto 24px;
+  color: #475569;
+  font-size: 1rem;
+}
+
+.grid-mundos-inicio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  text-align: left;
+}
+
+/* Eliminar marco azul del hero y recortar el borde interno de la imagen */
+#vista-inicio .hero-centrado {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  padding: 0 !important;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.10);
+}
+
+#vista-inicio .hero-centrado-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: none !important;
+  outline: none !important;
+  transform: scale(1.06);
+  transform-origin: center center;
+}
+
+/* Quitar el marco azul exterior de foco en main y en las vistas */
+main,
+main:focus,
+main:focus-visible,
+.vista,
+.vista:focus,
+.vista:focus-visible,
+#vista-inicio,
+#vista-inicio:focus,
+#vista-inicio:focus-visible {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}

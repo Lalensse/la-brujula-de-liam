@@ -81,6 +81,7 @@
 
   /* Cambio de vistas */
   function cambiarVista(nuevaVista) {
+    /* hook-inicio */ if (nuevaVista === "inicio") { renderizarInicio(); }
     detenerVoz();
     estado.vista = nuevaVista;
 
@@ -267,15 +268,9 @@
   }
 
   /* VISTA 0: BIENVENIDA NEUTRA */
-  function renderizarInicio() {
-    document.body.classList.remove("tema-nocturno", "tema-prehistorico", "tema-oceano");
-    document.querySelectorAll(".btn-mundo").forEach(function (b) {
-      b.classList.remove("activo");
-      b.setAttribute("aria-pressed", "false");
-    });
-
+  function pintarTarjetasMundos(listaMundos) {
     const grid = document.getElementById("grid-mundos-inicio");
-    if (!grid || !datos || !Array.isArray(datos.mundos)) return;
+    if (!grid || !Array.isArray(listaMundos)) return;
     grid.innerHTML = "";
 
     const iconosMundo = {
@@ -285,7 +280,7 @@
       "oceanos": "🌊"
     };
 
-    datos.mundos.forEach(function (m) {
+    listaMundos.forEach(function (m) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "tarjeta-mundo-inicio";
@@ -294,7 +289,7 @@
       const icono = iconosMundo[m.id] || "🌍";
       const intro = typeof m.introExplorar === "string"
         ? m.introExplorar
-        : (m.introExplorar["6-7"] || m.introExplorar["8-10"] || "");
+        : ((m.introExplorar && (m.introExplorar["6-7"] || m.introExplorar["8-10"])) || "");
       const numAnimales = Array.isArray(m.animales) ? m.animales.length : 0;
 
       btn.innerHTML =
@@ -318,6 +313,27 @@
 
       grid.appendChild(btn);
     });
+  }
+
+  function renderizarInicio() {
+    document.body.classList.remove("tema-nocturno", "tema-prehistorico", "tema-oceano");
+    document.querySelectorAll(".btn-mundo").forEach(function (b) {
+      b.classList.remove("activo");
+      b.setAttribute("aria-pressed", "false");
+    });
+
+    const lista = (typeof datos !== "undefined" && datos && Array.isArray(datos.mundos))
+      ? datos.mundos
+      : (typeof datosProyecto !== "undefined" && datosProyecto && Array.isArray(datosProyecto.mundos) ? datosProyecto.mundos : null);
+
+    if (lista) {
+      pintarTarjetasMundos(lista);
+    } else {
+      fetch("data/proyecto.json")
+        .then(function (r) { return r.json(); })
+        .then(function (d) { if (d && d.mundos) pintarTarjetasMundos(d.mundos); })
+        .catch(function () {});
+    }
   }
 
   /* VISTA 1: MAPA MUNDIAL */
@@ -1314,7 +1330,7 @@
       enlaceHome.addEventListener("click", function (e) {
         e.preventDefault();
         if (typeof aplicarZoomMapa === "function") aplicarZoomMapa(null);
-        cambiarVista("inicio");
+        /* init-inicio */ cambiarVista("inicio"); renderizarInicio();
       });
     }
 

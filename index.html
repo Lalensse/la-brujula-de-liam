@@ -62,39 +62,36 @@
     <!-- VISTA 1: EXPLORAR (MAPA) -->
     
     <section id="vista-inicio" class="vista vista-activa" aria-labelledby="titulo-bienvenida">
-      <!-- 1. Hero a pantalla completa -->
-      <div class="hero-pantalla-completa">
+      <!-- 1. Hero centrado y proporcionado -->
+      <div class="hero-centrado">
         <img
           src="img/hero-liam.gif"
           alt="La brújula de Liam: mapa del mundo y Liam explorador dando la bienvenida"
-          class="hero-fullscreen-img"
+          class="hero-centrado-img"
           onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='img/hero-liam.jpg';}else{this.style.display='none';this.nextElementSibling.hidden=false;}"
         >
-        <div class="placeholder-fullscreen" hidden>
-          <span style="font-size:3.5rem" aria-hidden="true">🧭🧒</span>
-          <p>Guarda tu imagen hero en <code>img/hero-liam.gif</code> o <code>img/hero-liam.jpg</code></p>
+        <div class="placeholder-banner" hidden>
+          <span style="font-size:3rem" aria-hidden="true">🧭🧒</span>
+          <p>Guarda tu portada en <code>img/hero-liam.gif</code> o <code>img/hero-liam.jpg</code></p>
         </div>
-        <a href="#bienvenida-exploradores" class="btn-bajar-hero" aria-label="Bajar a la bienvenida y elegir mundo">
-          ¡Empezar la aventura! ↓
-        </a>
       </div>
 
       <!-- 2. Texto introductorio para pequeños exploradores -->
-      <div id="bienvenida-exploradores" class="bienvenida-exploradores">
+      <div class="bienvenida-exploradores">
         <span class="bienvenida-badge">🧭 Cuaderno de aventuras</span>
         <h1 id="titulo-bienvenida">¡Hola, pequeño explorador!</h1>
         <p class="bienvenida-lead">
           Soy Liam y esta es mi brújula mágica. ¿Te vienes de viaje conmigo por todo el planeta?
         </p>
         <p class="bienvenida-cuerpo">
-          Aquí vamos a recorrer selvas misteriosas, bucear hasta el fondo del océano, buscar bichos asombrosos y viajar en el tiempo para conocer dinosaurios gigantes. En cada mundo podrás acercar el mapa, descubrir secretos de cada animal, jugar para ganar estrellas en tu pasaporte y cumplir misiones de Guardián para cuidar la Tierra.
+          Aquí vamos a recorrer selvas misteriosas, bucear hasta el fondo del océano, descubrir bichos asombrosos y viajar en el tiempo para conocer dinosaurios gigantes. En cada mundo podrás acercar el mapa, descubrir secretos de cada animal, jugar para ganar estrellas en tu pasaporte y cumplir misiones de Guardián para cuidar la Tierra.
         </p>
       </div>
 
-      <!-- 3. Selector de mundos debajo de la pregunta -->
-      <div id="selector-mundos-home" class="seccion-mundos-inicio">
+      <!-- 3. Selector de mundos centrado -->
+      <div class="seccion-mundos-inicio">
         <h2 class="titulo-eligemundo">¿Qué mundo te gustaría explorar hoy?</h2>
-        <p class="subtitulo-eligemundo">Toca una tarjeta para abrir su mapa y comenzar el viaje:</p>
+        <p class="subtitulo-eligemundo">Elige una tarjeta para abrir su mapa y empezar la aventura:</p>
         <div id="grid-mundos-inicio" class="grid-mundos-inicio" role="list"></div>
       </div>
     </section>
